@@ -1,0 +1,64 @@
+---
+title: "Findings"
+---
+
+## Publication and citation profile
+
+| Indicator | Query A | Query B | Direct | Supporting |
+|---|---:|---:|---:|---:|
+| Records | 435 | 102 | 43 | 72 |
+| Scopus citations | 3,991 | 1,126 | 446 | 563 |
+| Citations per record | 9.17 | 11.04 | 10.37 | 7.82 |
+| Dataset h-index | 30 | 17 | 10 | 12 |
+| Records cited at least ten times | 113 | 26 | 10 | 15 |
+
+Query B is a subset of Query A. Direct and supporting records are disjoint screening outcomes. The h-index is the greatest *h* for which at least *h* documents have at least *h* citations each.
+
+| Year | Direct | Supporting |
+|---|---:|---:|
+| 2020 | 5 | 6 |
+| 2021 | 4 | 1 |
+| 2022 | 4 | 8 |
+| 2023 | 0 | 10 |
+| 2024 | 7 | 21 |
+| 2025 | 23 | 26 |
+
+The 43 direct papers comprise 28 journal articles, 14 conference papers and one book chapter across 33 sources. Bibliometrix recorded 151 abbreviated author labels and 182 author appearances. Pareja-Blanco F appeared on six records and Sánchez-Valdepeñas J on five. These are counts of recorded labels, not verified unique identities. Citation totals are a snapshot. Missing affiliations and cited references prevent reliable geographic and co-citation analyses.
+
+## Keyword counts and sensitivity
+
+| Pair | Shared papers |
+|---|---:|
+| Velocity-based training / resistance training | 5 |
+| Velocity-based training / training prescription | 5 |
+| Resistance training / training prescription | 4 |
+
+| Minimum papers per keyword | Terms | Connected | Isolated | Links | Script communities |
+|---:|---:|---:|---:|---:|---:|
+| 2 | 29 | 26 | 3 | 56 | 4 |
+| 3 | 13 | 12 | 1 | 16 | 2 |
+| 4 | 6 | 6 | 0 | 6 | 2 |
+
+Training prescription is the most frequent author keyword (9 papers). Resistance training and velocity-based training follow (6 each). The matrix records 168 normalized author keywords. Personalized training appears in 2 direct papers in 2024 and 3 in 2025. Because the publication totals differ by year, this is a pattern within the sample.
+
+![Annual counts for the six leading author keywords in the screened sample.](assets/trends.png)
+
+![Document-level keyword co-occurrences at a minimum of three papers per keyword.](assets/heatmap.png)
+
+## Broad keyword map
+
+![Original broad VOSviewer image. The exact later map input count and settings were not logged.](assets/vos-broad.webp)
+
+Velocity helps explain the grouping of strength-related terms: a coach can use the speed of a lift as feedback when deciding which load to prescribe. Football, workload and monitoring describe a separate application. AI-related keywords group around personalized training because athlete measurements can inform recommendations for individual athletes.
+
+## Screened keyword map
+
+![Original VOSviewer visualization for the 43 direct candidates.](assets/vos-screened.webp)
+
+The visible blue group links planning and AI. The green group brings together connected devices and personalization. The red group includes learning and optimization terms alongside injury prevention. Shared terms tell us what authors describe together. The underlying papers are needed to determine which feedback rules they implemented and evaluated.
+
+These screenshots are preserved for interpretation. The executable analysis recomputes the numbers and the independent keyword communities, not the original VOSviewer layouts.
+
+## Priorities for full-text reading
+
+The direct set includes 24 plan or load decision studies, 8 between-session monitoring studies and 11 within-session adjustment or comparator studies. Start with Connor et al. for prospective load decisions, Zahran et al. for the planning model, and the session-RPE and bench press velocity-loss studies for comparators. For each paper, record the goal, the feedback signal, when it is collected and what future decisions the method changes.

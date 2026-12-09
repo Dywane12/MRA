@@ -1,0 +1,17 @@
+---
+title: "Mapping the literature on adaptive training planning"
+subtitle: "How athlete feedback can inform changes to a training plan"
+author: "Andrei Călin-Mihai"
+---
+
+An athlete can miss a session or make faster progress than expected. When that happens, should a coach change the next workout or revise the rest of the block? This bibliometric study maps the literature that could help answer that question.
+
+| 435 | 102 | 43 |
+|---:|---:|---:|
+| Records in the broad search | Records in the nested focused search | Direct candidates after screening |
+
+The focused query had a higher proportion of direct candidates. Reading the broader results was still necessary: **24 of the 43 direct candidates** appeared only in the broad search.
+
+The strongest recurring keyword pairs involve **velocity-based training**, **resistance training**, and **training prescription**. The VOSviewer maps also point to athlete monitoring and AI-supported personalization. These patterns help prioritize papers to read. They do not measure whether a training program improves performance.
+
+[See the findings](findings.qmd) · [Read the search methods](methodology.qmd) · [Reproduce the results](reproduce.qmd)

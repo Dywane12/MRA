@@ -1,0 +1,23 @@
+---
+title: "Reproduce"
+---
+
+## Public aggregate replay
+
+Create a Python 3.12 virtual environment and run:
+
+```bash
+python -m venv .venv
+source .venv/bin/activate
+python scripts/reproduce.py
+```
+
+On Windows PowerShell, activate with ` .\.venv\Scripts\Activate.ps1`. No Python packages are needed for the core analysis. The script reads frozen aggregate reference values and rebuilds the keyword threshold and community tables without accessing Scopus. See `build/results.json` and `build/keyword_thresholds.csv`.
+
+## Independent rebuild with authorized data
+
+Keep the original exports and the report's local analysis files outside the public Git repository. The detailed commands, file names and stage-by-stage validation are in the repository's `README.md`, `docs/reproduction.md` and `docs/queries.md`. A new Scopus export is a new snapshot and can yield different values. Automated replay uses the archived screening decisions, so it does not resolve the ten papers awaiting full text.
+
+## What was tested
+
+The core scripts were checked in an isolated Python 3.12.16 environment with both the public aggregate inputs and the original private snapshot. The two paths produced identical result JSON and keyword threshold CSV. The Quarto site renders from versioned content and images. No access to Scopus or VOSviewer is required to build the website.

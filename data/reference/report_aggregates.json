@@ -1,0 +1,567 @@
+{
+  "author_appearances": 181,
+  "author_labels": 151,
+  "categories": {
+    "Adaptive plan or load decision system": 24,
+    "Between-session monitoring-guided prescription": 8,
+    "Within-session dose autoregulation or comparator": 11
+  },
+  "direct": {
+    "citations": 446,
+    "h": 10,
+    "i10": 10,
+    "mean": 10.37,
+    "median": 4,
+    "records": 43
+  },
+  "indexed_terms": 389,
+  "keyword_count": 168,
+  "keyword_trends": {
+    "artificial intelligence": {
+      "2020": 1,
+      "2021": 0,
+      "2022": 1,
+      "2023": 0,
+      "2024": 0,
+      "2025": 2
+    },
+    "injury prevention": {
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 1,
+      "2025": 3
+    },
+    "personalized training": {
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 2,
+      "2025": 3
+    },
+    "resistance training": {
+      "2020": 3,
+      "2021": 1,
+      "2022": 0,
+      "2023": 0,
+      "2024": 1,
+      "2025": 1
+    },
+    "training prescription": {
+      "2020": 2,
+      "2021": 3,
+      "2022": 0,
+      "2023": 0,
+      "2024": 2,
+      "2025": 2
+    },
+    "velocity-based training": {
+      "2020": 3,
+      "2021": 2,
+      "2022": 0,
+      "2023": 0,
+      "2024": 1,
+      "2025": 0
+    }
+  },
+  "matrix_shape": [
+    168,
+    168
+  ],
+  "recurring_keywords": {
+    "artificial intelligence": 4,
+    "athletic performance": 2,
+    "athletic training optimization": 2,
+    "autonomic nervous system": 2,
+    "basketball training": 2,
+    "big data": 2,
+    "deep reinforcement learning": 3,
+    "dose–response": 2,
+    "fatigue": 3,
+    "heart rate variability": 2,
+    "injury prevention": 4,
+    "internet of things": 3,
+    "machine learning": 2,
+    "multimodal data fusion": 2,
+    "muscle strength": 2,
+    "performance optimization": 3,
+    "personalized training": 5,
+    "reinforcement learning": 3,
+    "resistance training": 6,
+    "smart healthcare": 2,
+    "sports training": 2,
+    "strength training": 3,
+    "structural adaptations": 2,
+    "training load": 3,
+    "training periodization": 2,
+    "training plan": 2,
+    "training prescription": 9,
+    "velocity-based training": 6,
+    "virtual coach": 2
+  },
+  "recurring_pairs": [
+    [
+      "artificial intelligence",
+      "injury prevention",
+      1
+    ],
+    [
+      "artificial intelligence",
+      "personalized training",
+      1
+    ],
+    [
+      "artificial intelligence",
+      "training load",
+      1
+    ],
+    [
+      "artificial intelligence",
+      "training plan",
+      1
+    ],
+    [
+      "artificial intelligence",
+      "virtual coach",
+      1
+    ],
+    [
+      "athletic performance",
+      "dose–response",
+      1
+    ],
+    [
+      "athletic performance",
+      "strength training",
+      2
+    ],
+    [
+      "athletic performance",
+      "training periodization",
+      1
+    ],
+    [
+      "athletic performance",
+      "training prescription",
+      2
+    ],
+    [
+      "athletic training optimization",
+      "injury prevention",
+      1
+    ],
+    [
+      "athletic training optimization",
+      "internet of things",
+      1
+    ],
+    [
+      "athletic training optimization",
+      "multimodal data fusion",
+      1
+    ],
+    [
+      "athletic training optimization",
+      "reinforcement learning",
+      1
+    ],
+    [
+      "basketball training",
+      "big data",
+      1
+    ],
+    [
+      "basketball training",
+      "internet of things",
+      1
+    ],
+    [
+      "basketball training",
+      "performance optimization",
+      1
+    ],
+    [
+      "basketball training",
+      "personalized training",
+      1
+    ],
+    [
+      "basketball training",
+      "smart healthcare",
+      1
+    ],
+    [
+      "deep reinforcement learning",
+      "multimodal data fusion",
+      1
+    ],
+    [
+      "deep reinforcement learning",
+      "smart healthcare",
+      1
+    ],
+    [
+      "dose–response",
+      "strength training",
+      1
+    ],
+    [
+      "dose–response",
+      "structural adaptations",
+      1
+    ],
+    [
+      "dose–response",
+      "training prescription",
+      2
+    ],
+    [
+      "fatigue",
+      "resistance training",
+      2
+    ],
+    [
+      "fatigue",
+      "structural adaptations",
+      1
+    ],
+    [
+      "fatigue",
+      "training prescription",
+      3
+    ],
+    [
+      "fatigue",
+      "velocity-based training",
+      3
+    ],
+    [
+      "injury prevention",
+      "machine learning",
+      1
+    ],
+    [
+      "injury prevention",
+      "multimodal data fusion",
+      1
+    ],
+    [
+      "injury prevention",
+      "performance optimization",
+      1
+    ],
+    [
+      "injury prevention",
+      "personalized training",
+      2
+    ],
+    [
+      "injury prevention",
+      "reinforcement learning",
+      1
+    ],
+    [
+      "internet of things",
+      "performance optimization",
+      1
+    ],
+    [
+      "internet of things",
+      "personalized training",
+      1
+    ],
+    [
+      "internet of things",
+      "smart healthcare",
+      1
+    ],
+    [
+      "machine learning",
+      "personalized training",
+      1
+    ],
+    [
+      "machine learning",
+      "training load",
+      1
+    ],
+    [
+      "multimodal data fusion",
+      "reinforcement learning",
+      1
+    ],
+    [
+      "multimodal data fusion",
+      "smart healthcare",
+      1
+    ],
+    [
+      "muscle strength",
+      "resistance training",
+      1
+    ],
+    [
+      "muscle strength",
+      "training prescription",
+      1
+    ],
+    [
+      "muscle strength",
+      "velocity-based training",
+      1
+    ],
+    [
+      "performance optimization",
+      "personalized training",
+      2
+    ],
+    [
+      "performance optimization",
+      "smart healthcare",
+      1
+    ],
+    [
+      "personalized training",
+      "smart healthcare",
+      1
+    ],
+    [
+      "personalized training",
+      "virtual coach",
+      1
+    ],
+    [
+      "resistance training",
+      "structural adaptations",
+      1
+    ],
+    [
+      "resistance training",
+      "training prescription",
+      4
+    ],
+    [
+      "resistance training",
+      "velocity-based training",
+      5
+    ],
+    [
+      "strength training",
+      "training periodization",
+      2
+    ],
+    [
+      "strength training",
+      "training prescription",
+      3
+    ],
+    [
+      "structural adaptations",
+      "training prescription",
+      2
+    ],
+    [
+      "structural adaptations",
+      "velocity-based training",
+      1
+    ],
+    [
+      "training periodization",
+      "training prescription",
+      2
+    ],
+    [
+      "training plan",
+      "virtual coach",
+      1
+    ],
+    [
+      "training prescription",
+      "velocity-based training",
+      5
+    ]
+  ],
+  "retrieval": {
+    "a_only": 333,
+    "query_a": {
+      "citations": 3991,
+      "h": 30,
+      "i10": 113,
+      "mean": 9.17,
+      "median": 4,
+      "records": 435
+    },
+    "query_b": {
+      "citations": 1126,
+      "h": 17,
+      "i10": 26,
+      "mean": 11.04,
+      "median": 4.0,
+      "records": 102
+    }
+  },
+  "screening": {
+    "broader-only": {
+      "exclude_publication_scope": 32,
+      "exclude_topic": 217,
+      "full_text_needed": 5,
+      "include_direct": 24,
+      "include_supporting": 55
+    },
+    "refined": {
+      "exclude_publication_scope": 9,
+      "exclude_topic": 52,
+      "full_text_needed": 5,
+      "include_direct": 19,
+      "include_supporting": 17
+    }
+  },
+  "sources": 33,
+  "supporting": {
+    "citations": 563,
+    "h": 12,
+    "i10": 15,
+    "mean": 7.82,
+    "median": 3.5,
+    "records": 72
+  },
+  "top_authors": [
+    [
+      "PAREJA-BLANCO F",
+      6
+    ],
+    [
+      "SÁNCHEZ-VALDEPEÑAS J",
+      5
+    ],
+    [
+      "WEAKLEY J",
+      4
+    ],
+    [
+      "CORNEJO-DAZA PJ",
+      3
+    ],
+    [
+      "GARCÍA-RAMOS A",
+      3
+    ],
+    [
+      "LEÓN-PRADOS JA",
+      3
+    ],
+    [
+      "RISCART-LÓPEZ J",
+      3
+    ],
+    [
+      "SÁNCHEZ-MORENO M",
+      3
+    ]
+  ],
+  "top_citations": [
+    89,
+    76,
+    53,
+    34,
+    23,
+    22,
+    15,
+    14,
+    13,
+    11
+  ],
+  "top_indexed": [
+    [
+      " HUMAN",
+      17
+    ],
+    [
+      " HUMANS",
+      15
+    ],
+    [
+      " MALE",
+      13
+    ],
+    [
+      " PHYSIOLOGY",
+      13
+    ],
+    [
+      " RESISTANCE TRAINING",
+      13
+    ],
+    [
+      " SPORTS",
+      12
+    ],
+    [
+      " CONTROLLED STUDY",
+      11
+    ],
+    [
+      " ADULT",
+      10
+    ]
+  ],
+  "top_sources": [
+    [
+      "INTERNATIONAL JOURNAL OF SPORTS PHYSIOLOGY AND PERFORMANCE",
+      4
+    ],
+    [
+      "JOURNAL OF STRENGTH AND CONDITIONING RESEARCH",
+      4
+    ],
+    [
+      "ADVANCES IN INTELLIGENT SYSTEMS AND COMPUTING",
+      2
+    ],
+    [
+      "INFORMATICA (SLOVENIA)",
+      2
+    ],
+    [
+      "INTERNATIONAL JOURNAL OF ENVIRONMENTAL RESEARCH AND PUBLIC HEALTH",
+      2
+    ],
+    [
+      "SCANDINAVIAN JOURNAL OF MEDICINE AND SCIENCE IN SPORTS",
+      2
+    ]
+  ],
+  "types": {
+    "Article": 28,
+    "Book chapter": 1,
+    "Conference paper": 14
+  },
+  "years": {
+    "2020": [
+      5,
+      6
+    ],
+    "2021": [
+      4,
+      1
+    ],
+    "2022": [
+      4,
+      8
+    ],
+    "2023": [
+      0,
+      10
+    ],
+    "2024": [
+      7,
+      21
+    ],
+    "2025": [
+      23,
+      26
+    ]
+  }
+}

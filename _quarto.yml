@@ -1,0 +1,24 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+    - methodology.qmd
+    - findings.qmd
+    - reproduce.qmd
+website:
+  title: "Adaptive Training Literature"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Overview
+      - methodology.qmd
+      - findings.qmd
+      - reproduce.qmd
+  page-footer: "Andrei Călin-Mihai · Research methodology · Scopus snapshot: November 2026"
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    embed-resources: false

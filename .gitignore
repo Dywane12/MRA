@@ -1,0 +1,16 @@
+.venv*/
+.quarto/
+_site/
+build/
+private/
+__pycache__/
+.Rhistory
+.RData
+*.bib
+**/normalized_records.csv
+**/co_word_matrix.csv
+**/Scopus_Abstract_Screening.csv
+**/summary.txt
+
+/.quarto/
+**/*.quarto_ipynb

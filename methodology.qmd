@@ -1,0 +1,33 @@
+---
+title: "Methodology"
+---
+
+## Search and eligibility
+
+Scopus supplied bibliographic records from 2020–2025. The focused query adds feedback, training load and monitoring terms to the broad query. The original snapshot was exported on 11 November 2026. The exact strings and export fields are [in the search protocol](#complete-search-protocol).
+
+## PRISMA-style screening flow
+
+```{mermaid}
+flowchart TD
+    A["Scopus exports: 537 rows across A and B"] --> B["Overlap removed: 102 records"]
+    B --> C["Unique records screened: 435"]
+    C --> D["Excluded: 310 (269 topic, 41 publication scope)"]
+    C --> E["Direct candidates: 43"]
+    C --> F["Supporting papers: 72"]
+    C --> G["Unresolved: 10 need full text"]
+```
+
+This is a bibliometric screening flow adapted from [PRISMA 2020](https://www.prisma-statement.org/prisma-2020). It neither presents a completed full-text systematic review nor marks the 43 candidates as finally eligible studies. Counts refer to records, not necessarily distinct underlying studies.
+
+The queries were deduplicated by the Scopus publication identifier. Title and abstract decisions were recorded as direct, supporting, excluded by topic, excluded by publication scope, or requiring full text. The archived screening log is an input to replication. The scripts do not redo those judgments.
+
+## Keyword analysis
+
+Use the author keywords, split on semicolons, normalize case and whitespace, apply the included thesaurus, and count a term only once per paper. For example, *personalised training* becomes *personalized training*. A pair count is the number of papers containing both terms.
+
+Compare minimum frequencies of two, three and four papers. For the clustering check, weight a pair by its shared-paper count divided by the product of both term frequencies and apply deterministic greedy modularity merging. This analysis is separate from the clusters in the saved VOSviewer screenshots.
+
+## Complete search protocol
+
+{{< include docs/queries.md >}}

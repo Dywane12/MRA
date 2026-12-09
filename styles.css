@@ -1,0 +1,7 @@
+:root { --ink:#163049; --accent:#12696f; }
+body { color:var(--ink); }
+.navbar { background:var(--ink); }
+h1,h2,h3 { letter-spacing:-.025em; }
+a { color:var(--accent); }
+figcaption { color:#536477; }
+main { line-height:1.65; }
