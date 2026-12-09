@@ -1,0 +1,1742 @@
+{
+  "0027275a220453bfb4ed8cb73951c9f9ac3b0530b64e3bf72c5896dadedf52ab": [
+    "exclude_topic",
+    ""
+  ],
+  "00a6693c7ef93665270ebd9b32f6b0790dd47fc9c86385ab4f2f8070e30d6227": [
+    "exclude_topic",
+    ""
+  ],
+  "00b43fa925bf72a1796e40cf93dc335c41a3fe9590dc13c6e825bd6fa1afbd37": [
+    "exclude_topic",
+    ""
+  ],
+  "00d1dadde1f5900e1662ab566d809e5c9acd7a54e5c8847786daee29d17985b0": [
+    "include_direct",
+    "Adaptive plan or load decision system"
+  ],
+  "00ff8a5ae0f38b8ba634106abcbc31e1cbf511f6f042bd262eb6d531add59518": [
+    "exclude_topic",
+    ""
+  ],
+  "01a53fe7efb257d878318d7b2344c9ec7971ef65ebe71b205890e9969c330e81": [
+    "exclude_topic",
+    ""
+  ],
+  "0250db496c3726ed1d00ac5ce62dde82bdebf83914e4fe2776772ebb40f4e547": [
+    "include_supporting",
+    ""
+  ],
+  "026f4da1a4f71ad88c3a96695543460a343b2baf5a7d126a0fc193fad7bf14e9": [
+    "exclude_topic",
+    ""
+  ],
+  "02fbf579a4ab31fa3c455965e60c3fe01720a7221f461942c1079f3edbd0d8fe": [
+    "exclude_topic",
+    ""
+  ],
+  "034f0a369208d60667a1f83ff35b8b54478a083e43a24c864558507f32cdce81": [
+    "exclude_topic",
+    ""
+  ],
+  "0394c03f5dec8dd97f313954964b076a1d7ba9164ae048403aba098fe69785a4": [
+    "include_direct",
+    "Adaptive plan or load decision system"
+  ],
+  "03c2ef3eb4e5cdd64a7004e47d292bc171a2aed3b9a364b042825e2a420a8a0b": [
+    "exclude_topic",
+    ""
+  ],
+  "03d9a7348e6a0832a07bb6a9b8af539a37af4e3c07b57d2ea0f8b20098b69aea": [
+    "exclude_topic",
+    ""
+  ],
+  "043ba588f7e8e4e175526880de77456e13b25b18f547bb8f3141fad1bd0e185e": [
+    "exclude_topic",
+    ""
+  ],
+  "04d18d681519fd942aa880120c53fd1f03232fcd789d5ec7bd9aa142325d7dfb": [
+    "exclude_topic",
+    ""
+  ],
+  "08a3094b7ed8e6d2bc4220d667811fd9f16a5ec3a0d4d7af0bc342698803c258": [
+    "include_supporting",
+    ""
+  ],
+  "092afd39f9a4ce858fb36e642c46065b005459642859781c6bdba1e969bff505": [
+    "include_direct",
+    "Within-session dose autoregulation or comparator"
+  ],
+  "0a2a301633d1c5a5185a3ddca96e8e4614209d1332989986f1b0ee3e5183b7fa": [
+    "exclude_topic",
+    ""
+  ],
+  "0a4c33229cf6d5a65d08bad081194661c7868be3f8c66ffd10153e01ffe1d9de": [
+    "include_supporting",
+    ""
+  ],
+  "0a84d4c2b0fbf12a8eb4303d6cb5fec1bcc6154b8ed42700b8a26a90e15c6a1b": [
+    "exclude_topic",
+    ""
+  ],
+  "0cdbf49f7eb29c09a60f0d9403900e8542a7d3e15b28e3f001e980aed291194a": [
+    "exclude_topic",
+    ""
+  ],
+  "0d043dbc9314fa0005681f444d5af3841340292b04db5cac7ae0e988852088fc": [
+    "exclude_publication_scope",
+    ""
+  ],
+  "0d98a208ebbfdd5959244736b14a6a93eec7da22c079191abaa0d46b8afc1694": [
+    "include_supporting",
+    ""
+  ],
+  "0df9738091ac3aa36155b028ebbafc87f114ae6d7ed6a7816be6ab02727d38f3": [
+    "exclude_topic",
+    ""
+  ],
+  "0e5f105ca49241b244e4b5586501d76122ba09ff32e3dd9663c1336432260729": [
+    "include_supporting",
+    ""
+  ],
+  "0e5ff05b6c0091b1f82e6e9c0eeb8647725c9c7c81b2c874bbae81f402d1c770": [
+    "include_direct",
+    "Between-session monitoring-guided prescription"
+  ],
+  "0f99c78b2c8d8b99f897a6c84edfe65d7471c2a017edb0c826e66ca0c013ba41": [
+    "include_supporting",
+    ""
+  ],
+  "1030883a15fc3f162adb9a15e4d8d0228225e004710020382f6d8d62c27582dc": [
+    "exclude_topic",
+    ""
+  ],
+  "104c56cab3d644b4868802b8ec2d4d84ec68d18c199a85873c4460bf3639fa7f": [
+    "exclude_topic",
+    ""
+  ],
+  "1066787e5779a84bffc470dbec90e36ff59f71ddf052725f52918f2bdcc93f1d": [
+    "exclude_topic",
+    ""
+  ],
+  "115a04844bf660b6075b715961fb462f569f5ea8420bed47382d4fe6386b2b30": [
+    "exclude_topic",
+    ""
+  ],
+  "11913fc3d6bf8397f5af58ff618805e1620b5f575f0b9c662cdb3361d37dd8dc": [
+    "include_supporting",
+    ""
+  ],
+  "121b4a07599ccdbdc80e1306885f69ae1f0ab32742c9e325afe60c3bbabf60d6": [
+    "exclude_topic",
+    ""
+  ],
+  "12680304a7224c56cf63f1db292168a0c3710da927cfc78d93180bd74a73596b": [
+    "exclude_publication_scope",
+    ""
+  ],
+  "12d1a782d788f7bb738474ef523f7a2daf8774c2f6fe0fb3beed2482ba26e4b7": [
+    "exclude_topic",
+    ""
+  ],
+  "13375ebd8830d0c451f03c7b48bb4e7041760940916a21a11c7653dac4a2b828": [
+    "exclude_topic",
+    ""
+  ],
+  "147e4568549bf69012aece7b9f8e9f79adcaa1bec718897282e577cd43a8ef37": [
+    "exclude_topic",
+    ""
+  ],
+  "1595faec990d9538697d5619b995a86087048890f73d156fcd5d1b52a2dc5312": [
+    "include_supporting",
+    ""
+  ],
+  "161a2ef55319fb42f50c5e8251dab9547a699b41d438061eb3f4e6e24a8b1150": [
+    "exclude_publication_scope",
+    ""
+  ],
+  "170349f95671a157a3ca592432c5176a82af5bc898e3178a50c54b4a404eb9d6": [
+    "full_text_needed",
+    ""
+  ],
+  "17ab84bdc1ff4b536f5abf85ed3634a3843a240cc5d418060703aa35eef7a396": [
+    "exclude_topic",
+    ""
+  ],
+  "17b264ccea61a4d79ac963ce8e7b7ab764dd5f9c9344970a163894c2f8523131": [
+    "exclude_topic",
+    ""
+  ],
+  "18e390226073b51bf5611a90d50dff047d427b4d3adf42d9f30ed484f80d654c": [
+    "exclude_topic",
+    ""
+  ],
+  "19d91fe5806538e5f13b41caa0108f731aac9c42ce56452e4fb5eb34569b1f33": [
+    "exclude_topic",
+    ""
+  ],
+  "1a17a916181bedc9c10e160c91ec71488cd5a53ee17e514850d9a1cd1fc68264": [
+    "exclude_topic",
+    ""
+  ],
+  "1a53e581ec688a912a45fa73a53ba621ea10ec5771a3e0f78055faf4d68501c6": [
+    "exclude_topic",
+    ""
+  ],
+  "1caa48d7706c1ac9e7e46f3ccfd037a45cd1ed1ddc16b886cb04ba63954c101a": [
+    "include_direct",
+    "Adaptive plan or load decision system"
+  ],
+  "1d1cb1e50a9a356dec505b9c572710f0e38acfbd65baa4cd54f293747f9e7a44": [
+    "exclude_topic",
+    ""
+  ],
+  "1dac5c73aac0397d62e24e25c313f4f5739334455daef8063ff53715f8c3d9ac": [
+    "exclude_topic",
+    ""
+  ],
+  "1df8cf9a071cf12bbab697c43ad6db29dffda6a7c91bf5e803a4ae808273a4bf": [
+    "exclude_topic",
+    ""
+  ],
+  "1ea3f60f07ef742450f83080b4dda2e6f842adaa0b9d93081d2a402ba91937d6": [
+    "exclude_topic",
+    ""
+  ],
+  "1f2a313afafa6ff3820932cde5d306a277c0bd0ac35c85334a96e404959d0cd8": [
+    "exclude_publication_scope",
+    ""
+  ],
+  "1f7973e47bedab9e3ca0a69b7cf350209146e0d80c5567f97b98789e0c651423": [
+    "include_supporting",
+    ""
+  ],
+  "1fc334d22ef33d6fec97bc778e91c530f86fc67a4f77baa2fc6c83d9aefd728c": [
+    "include_supporting",
+    ""
+  ],
+  "21bf14530422a49c042066d5875cdb487d67d0cce96bf178eee104f410cae24c": [
+    "exclude_publication_scope",
+    ""
+  ],
+  "2267c7aa55a2f5cad75b3313d6b21c7ad62061d2aa42e2e105e57ae248e156e1": [
+    "full_text_needed",
+    ""
+  ],
+  "228829349126024483250ddf57630a339ca5340f2aaa570eac92712989ced027": [
+    "exclude_topic",
+    ""
+  ],
+  "22d8136288f2fe9e0673c81853f5bc646bb49968d4e400b1f135972222ff67f0": [
+    "exclude_publication_scope",
+    ""
+  ],
+  "238b3f95ba055822ef5670af4eb7b9b6dea651bb33c27b1c74b96a7ec0968d3c": [
+    "exclude_publication_scope",
+    ""
+  ],
+  "24d1bf7b31e439a0e550a7dfde83de638fcc3734498924f047a1a1e592b0dd11": [
+    "exclude_topic",
+    ""
+  ],
+  "251ef186f4125d7a627eba5375a589ea0bb136054836e8c5977609134f3a0c70": [
+    "exclude_publication_scope",
+    ""
+  ],
+  "25ae383ceae9dc9791c0154d8ca84f47c2ea877a3e36b397c697a76b0a51e5c6": [
+    "exclude_topic",
+    ""
+  ],
+  "2628555292c2e37d048f861b3305c17f70e262abf3061643a3e5474e6f481ae5": [
+    "exclude_topic",
+    ""
+  ],
+  "27b94f3b42434d190bdd53395b47b88c99541c022a62895a1fbedcaae54f113f": [
+    "exclude_topic",
+    ""
+  ],
+  "27c7f35afe52cc722ab4082d832cd03a9c6d1e78c1e70221cd9a235cf10ba877": [
+    "exclude_topic",
+    ""
+  ],
+  "27ccb3238847c39d86f7455339dd04552075f3699cd435a9fd70c391c78769a1": [
+    "include_direct",
+    "Between-session monitoring-guided prescription"
+  ],
+  "283729741de40b60ba4d6309524cfec8e39556995af4193d4122076c049b0cca": [
+    "include_direct",
+    "Adaptive plan or load decision system"
+  ],
+  "287a2314d614753db6655b327a262201549abce04a9585d5ec5dddfa899487ed": [
+    "exclude_topic",
+    ""
+  ],
+  "28c95fd1531b735396d54f175523de35e27a56e525f4900b4ff189a85a8927ba": [
+    "exclude_topic",
+    ""
+  ],
+  "296b0889ccca65ce404e88a6cca47d594adf1024e44a04a6ec451257b3c77898": [
+    "exclude_topic",
+    ""
+  ],
+  "29d655d7ee3f5665b7ba549f9156fd9fa5912a222d289c54918086c63fdddcba": [
+    "exclude_topic",
+    ""
+  ],
+  "2af5add6c321319ac62c0bddd928013708a9501bcf725ba42936d9290a6a9dbc": [
+    "exclude_topic",
+    ""
+  ],
+  "2b5009ac44622431da7ba37d7a882d2b74561f2962da695b783731cf69aa0392": [
+    "include_direct",
+    "Adaptive plan or load decision system"
+  ],
+  "2b758212f6f8b31ddcdcd0d187cc0a48c5c265cf77b42f8cad0fe231bf4221a3": [
+    "exclude_topic",
+    ""
+  ],
+  "2c43a4e4f4f60bafe0f592595313b44cacbce4aa1e47d4f5de8333511c974981": [
+    "include_supporting",
+    ""
+  ],
+  "2cd8736eaa91bedd6f845dcdddcb348fbbc9908810e803e4670e57cbc7dac425": [
+    "exclude_topic",
+    ""
+  ],
+  "2ce80512dc455d9af39a99135049cbb16f2a4ba528539c4bdeca8cb6dfeea2b6": [
+    "exclude_topic",
+    ""
+  ],
+  "2d278984255e1d4b4d405cfb6b1179b93365171a62c06c1166d28e87b3107b7f": [
+    "exclude_topic",
+    ""
+  ],
+  "2e454c1c5509f0fc533aad6155eae69de9517c09e265a33b3b8066074d1e6809": [
+    "exclude_publication_scope",
+    ""
+  ],
+  "2ed6464bdbc6330bb0756c53666a0956dd36d26c7674dc0eb6a0599cc0147543": [
+    "exclude_topic",
+    ""
+  ],
+  "2f1ae2d45b5b9f253e4f036b2fe9ebcd06fc2c57f95540d50a654087238c8b95": [
+    "exclude_topic",
+    ""
+  ],
+  "2facfbc62ff63062323e51ff56d3646f02c1080c4ca83cc982c9a303e1e4afa5": [
+    "exclude_topic",
+    ""
+  ],
+  "2ff74024aa1f02d9791dfb2e6d10a9c1c2444b7490b91868394c9b6d684901e5": [
+    "exclude_topic",
+    ""
+  ],
+  "303ee480a33a582b667632d6e39b71b3944ca2a2a5c253146c9feec4fa876b6f": [
+    "exclude_topic",
+    ""
+  ],
+  "30d4e3963cc62d32197c96fa2a3dc2a5c7374432634459f1b98cf90b2686d6fc": [
+    "exclude_topic",
+    ""
+  ],
+  "317878120162b1c6176afc4c108db753c74c420735f24b36755c6cba1624bb8d": [
+    "exclude_topic",
+    ""
+  ],
+  "31affaa4cc33abf7f859c982d01946c3b5c8a0b46fcc6505d2f7cb82f32654ac": [
+    "exclude_topic",
+    ""
+  ],
+  "32273ef8506978475a69d8e05255b53e5cad62e116cbc003cc09dc405b7e11ed": [
+    "exclude_topic",
+    ""
+  ],
+  "322d5386fc6b1fbfa8627fc62949666b2e8d591760527823ff8d63d458844c0d": [
+    "include_supporting",
+    ""
+  ],
+  "32a7c9c7190fe98913f72b93b6d2893a48070a7abdb43d191196b4d90cbac220": [
+    "exclude_publication_scope",
+    ""
+  ],
+  "332c21e23ff33c289875d8b65368d9550829d70bbce427fafe84dcea521ff392": [
+    "exclude_topic",
+    ""
+  ],
+  "335e43daed948cc74be7f55c34ca7f2c5a3a9ffe97e8faa9584b5117c322a2a2": [
+    "exclude_topic",
+    ""
+  ],
+  "339a72080f2f457e89da33bfdd1b45b6d5cc1b4cfe7a379c5fbcb83104b99c45": [
+    "exclude_topic",
+    ""
+  ],
+  "33b1c27163932ba3ecb257db0814edf2ff280f4e34e5c6d999d7cdeae312d035": [
+    "exclude_topic",
+    ""
+  ],
+  "33de306d520e72d5a1d82fd244753fdfad39beeaf846bf2c7ff0b776ecf9bcfe": [
+    "exclude_topic",
+    ""
+  ],
+  "33e4f7bde662cc197afa373582062132becb55dffd3f734ee2374e2e4b32b0df": [
+    "include_direct",
+    "Adaptive plan or load decision system"
+  ],
+  "3491b747c69d6b1ea06d2b1cd453e6c63ae4eefd02b736bcb11c75c1546fdbbf": [
+    "exclude_topic",
+    ""
+  ],
+  "34d2965eb8a81f99a6e7ab46622d3d9d63f9cd1e112048cf5fea89aa3dbe0ffe": [
+    "exclude_publication_scope",
+    ""
+  ],
+  "3584c87d814d49456ca3d86fde8a1685fc810de917c4892cf8d3ade4274ce3d5": [
+    "include_direct",
+    "Between-session monitoring-guided prescription"
+  ],
+  "3636dc814f2e082992c003caa01b13cc017fe06745c9a66466bfc1809834035e": [
+    "include_supporting",
+    ""
+  ],
+  "36472d107d98cb1dac795ba6379242f4527094944582b96a33b2e9e27931281b": [
+    "include_supporting",
+    ""
+  ],
+  "36580c7f227edd3dddaff185cc5ea018cdb9b3d1c17d346abc31874fd1bb21a7": [
+    "include_direct",
+    "Between-session monitoring-guided prescription"
+  ],
+  "367b36f492b06c4c25e17d8956dcf99131e3a0f31d5ca519435e2fc3a77404a3": [
+    "exclude_topic",
+    ""
+  ],
+  "368bc2e338b1f2782d8b29cf90ea5e724d96db32226bc6c9abc80262172af164": [
+    "exclude_topic",
+    ""
+  ],
+  "3691d635c6eb503c313791206bd96a0f21dc7269d8ef325f0242b5d1277d61a1": [
+    "exclude_topic",
+    ""
+  ],
+  "36ba4242f0ef69e3f4b28da509dc6124f7258860217de3cee1b32d6ac9570823": [
+    "exclude_topic",
+    ""
+  ],
+  "37153ebe22fcfe989f3559fd6215552896afda8a931d6629b114cd4d66891176": [
+    "exclude_topic",
+    ""
+  ],
+  "3740bb70c1017d7ac2580dfc70b43f993e6c8ffba516e5445d930d247e500c79": [
+    "exclude_topic",
+    ""
+  ],
+  "3742f84480aa9808c24766260021ba3daab8df41429aeb5a4f4a5450d53089db": [
+    "exclude_topic",
+    ""
+  ],
+  "3802ee494f4efd2f97fd35b8c0a189b1325859ccaf7c6d3ad9999d5f8db278bf": [
+    "exclude_topic",
+    ""
+  ],
+  "38428d7650ccba569c341b36dad9345c1d82b011cee9b0731bab6acbdb860a0e": [
+    "exclude_topic",
+    ""
+  ],
+  "38b925dab0cecff474b76877f320260308662f0b7d7e21b75181c0fce882112e": [
+    "include_direct",
+    "Within-session dose autoregulation or comparator"
+  ],
+  "39736974ed8b97c7d258271c0588ab1433c5b30ebade3c584799ef98f3114ec6": [
+    "exclude_topic",
+    ""
+  ],
+  "39876a888fbaaed5aacb3f39d6da6c6d0bb661e0437d81c8573a51eb1f59d15a": [
+    "exclude_topic",
+    ""
+  ],
+  "39f768c9b1aca2d4863b405a9331c5d12e7969a1e319190ea54ef0f95de70dac": [
+    "include_supporting",
+    ""
+  ],
+  "3a8115c4b7dc5617b951c478e3fd24b00806e0df5e971520b637b3f389990ec8": [
+    "exclude_topic",
+    ""
+  ],
+  "3adccac2d1ad90c5f6232eb318d057a9b73ffd766d66883dcc5f6f1b6dfdd519": [
+    "include_supporting",
+    ""
+  ],
+  "3ba7789adb7b96455f618c206d69f4d0b4b814e0d3adfd5bce0da7178f758841": [
+    "exclude_publication_scope",
+    ""
+  ],
+  "3bf1e656e8bd00a93d522b9e7c3a2bceffbbd5dfb21307364f24c02374feba55": [
+    "exclude_topic",
+    ""
+  ],
+  "3d380cadaa8636b72f3b5c2b2aac68dd699595329869f6c3d5103d5ce4920b58": [
+    "exclude_topic",
+    ""
+  ],
+  "3eb2c1e612b6fc5dd54a9a3929df29b5c8149ff0e87c7e8aeece379e8e107e28": [
+    "exclude_topic",
+    ""
+  ],
+  "3f02bc8f5d7e595c4b99a07e85736fa5c6c6bf794d02abb5e56cb9821acc3d8f": [
+    "exclude_topic",
+    ""
+  ],
+  "40304f700fc639452b3c1a9db7b56bc9155e14c8ee305ad9e22029b6e43fc6c9": [
+    "full_text_needed",
+    ""
+  ],
+  "40c8ab508c09318201462d57d697f87bbcea9b23d672a2ad0bbd472b8db54f23": [
+    "exclude_topic",
+    ""
+  ],
+  "40f26e035572d9a2869c9acad315dbda1c1691b196c3a6eb5e034d400d55925f": [
+    "exclude_topic",
+    ""
+  ],
+  "4142bfa5f06b63adbaabc630974d55e5c28260540119c056e8650453b8680bf7": [
+    "exclude_topic",
+    ""
+  ],
+  "41aa212612feafcc6706a6735eb0eee8c5214e04db1c7d5dbf90b4eb9275f70c": [
+    "full_text_needed",
+    ""
+  ],
+  "41f0617687a3f6aca7cfa705a69b748dc8a3f5293565edfe4cb21b02f49a886e": [
+    "include_supporting",
+    ""
+  ],
+  "41f85a043e4ef67b727cc624c1fb4adc0a7dccbcd19a653c8c69386714cdf03a": [
+    "exclude_topic",
+    ""
+  ],
+  "421002fc267664121231ca735d7e7e1175a0193ae5fc511995a25a7612b55b6c": [
+    "include_direct",
+    "Within-session dose autoregulation or comparator"
+  ],
+  "424508a444f6abd3b1889ff566fe094f1c8c3b8c33ab9227cc263102edee8488": [
+    "exclude_topic",
+    ""
+  ],
+  "42b18137c982a1c0f51fb747bb1828acb2ccee5acdc2da928affcdc39a3aca9b": [
+    "exclude_topic",
+    ""
+  ],
+  "42cce1178ced1abd5be532f90ba87a4a3f38b52169a810d288736ad0176dc416": [
+    "exclude_topic",
+    ""
+  ],
+  "42fd6e7a876e060178ffbfa63d775c5823e36f7f24174438f1908b4b4a2825da": [
+    "include_direct",
+    "Adaptive plan or load decision system"
+  ],
+  "432e8db734bad22cc02e22268e03dbd94e466fee774cee506b909ee74607b2ad": [
+    "exclude_topic",
+    ""
+  ],
+  "450369c237add8a9eefff30f57e9002e8235256efcb3945f55c0d89de84f36bf": [
+    "include_supporting",
+    ""
+  ],
+  "463d91a31e410f15dee0e18f32ed754462d2b25f1176ffabd9094b548c82009a": [
+    "include_supporting",
+    ""
+  ],
+  "47133849291291836fc89a507cbc50e34e4bb27f3c2dd20ace3c52eede4e991a": [
+    "exclude_topic",
+    ""
+  ],
+  "472c8c8d23d043f9452dc5c757b914f8d89d29462086fe5fc8e1a1d08d8e4063": [
+    "exclude_topic",
+    ""
+  ],
+  "47a2905d8cc4f0623aa55720229dce55a910401918b1705d818961f6177c6f19": [
+    "exclude_topic",
+    ""
+  ],
+  "47bdc1b21a140aea6b92aca012ba9088e0f9dd5b9744de60a003fe733153ee61": [
+    "exclude_publication_scope",
+    ""
+  ],
+  "492830527cc01234bc0fd32801e5654f87b85747e6a2d8e5e4c27f25c0eeba4a": [
+    "exclude_topic",
+    ""
+  ],
+  "4c6ee00a97d769c128a0b4c60fbffc41a4d23264594d3f24b646fa2fc68b822d": [
+    "include_supporting",
+    ""
+  ],
+  "4c98faafc8d4faaf5d7fa913604d2679093727a6100d637e0454e47843862250": [
+    "exclude_publication_scope",
+    ""
+  ],
+  "4d0147bbcbf88b4aff4133763619c553d96f2ab0862e66b311268ca7a630be1a": [
+    "exclude_topic",
+    ""
+  ],
+  "4d0b4f5f527608bc0cc973ed762fb0e181dcb1a47a777a14b8c5965060d2c18c": [
+    "exclude_topic",
+    ""
+  ],
+  "4d652289c70f0597a29667ae6f1a9a41df90efae7478824201233bce46b0a567": [
+    "exclude_topic",
+    ""
+  ],
+  "4e008e11c3bdeab995ae259db174ecedce82c810abbdcd11d0c609901530811a": [
+    "exclude_topic",
+    ""
+  ],
+  "4f007582a832069d19598ff8d3f2e0da3c8bc50d604c57e5111a32da5ddb64d7": [
+    "exclude_topic",
+    ""
+  ],
+  "4f1483c2003aed75e6d6c0423717aa6e6afbc0607fd4195bdcd533d2e65daf11": [
+    "exclude_topic",
+    ""
+  ],
+  "4ff995b5fb35c072eb50d232a0c6a093039f1f8c7f00cd7e86dfba9a6bad068e": [
+    "exclude_topic",
+    ""
+  ],
+  "524576b7007d31f59f2c8f506dd873eda03e95d8b2625c1aab75901b03a86aba": [
+    "exclude_publication_scope",
+    ""
+  ],
+  "52897035e36167b49bd9d33d638ba2079aa98563e94b16019c20c6f5f705ff5b": [
+    "exclude_topic",
+    ""
+  ],
+  "52bcf0c47b1261e4f4407048a3955c80e53d481f0ddb53eeb8beed55ae399326": [
+    "exclude_topic",
+    ""
+  ],
+  "5525adc7ceca09230c574d67d53dbf54c64bc33c60974baa87762ae37608b1ad": [
+    "exclude_topic",
+    ""
+  ],
+  "55f8a4d65be32ae420c74640ca9773db72cee71d05fcc564693adb0d2793fc0c": [
+    "include_supporting",
+    ""
+  ],
+  "5636c96ffed4492955e2a4aa7b14320919fa4a8c4ef86ea7feafea884a238fb7": [
+    "exclude_topic",
+    ""
+  ],
+  "56f3fa43fc6453647f1cf48dd0ba5e92cbb8a51879b8422ed60428ad30111850": [
+    "exclude_topic",
+    ""
+  ],
+  "57564a05602ed792b0bbb540a42e2b4bc0d667ac3a1afc5410ec59dde782734e": [
+    "include_direct",
+    "Within-session dose autoregulation or comparator"
+  ],
+  "576f4b63d75f6a596d66c6490ce06ee304be165a270326a3dde17cedb2c64be3": [
+    "exclude_publication_scope",
+    ""
+  ],
+  "577f8a72c0e5033b62755216767ed8945a16f57903aa73120a1449bffa8bb051": [
+    "exclude_topic",
+    ""
+  ],
+  "5785bba34fb8abd2bced81f8cbe8163472f92766091b96277dee791aaddc2222": [
+    "exclude_topic",
+    ""
+  ],
+  "57ec38a7161c31384d1b63f8f2ff49d67ad33529d076dd29883df837ea2fa5f2": [
+    "exclude_publication_scope",
+    ""
+  ],
+  "57f2c8cdaac1a5072c93f24596c05fbdd39c087f037506dee879650c972ad4e7": [
+    "include_direct",
+    "Between-session monitoring-guided prescription"
+  ],
+  "5881e45f69343a15aa3691efc879f62be513da755edbfd5bb5b67ec3657b0607": [
+    "exclude_topic",
+    ""
+  ],
+  "59cce4825fe067069078300d8a847f64a62e5e0996ce84318a129e662b05d42e": [
+    "exclude_topic",
+    ""
+  ],
+  "5a058e22125f4a3faa49c045468dacf0ba96a44aabfb917e2043880d7e3c97d2": [
+    "exclude_topic",
+    ""
+  ],
+  "5ae1883683fede3ae316758286abbfa10ce0b47b63b301a13e5e4e2281135f17": [
+    "exclude_topic",
+    ""
+  ],
+  "5bde8123d9e0c0b3a41c853de6cfc2f70e5cc38587b6db2eb2cb4690f7d1b8d6": [
+    "exclude_topic",
+    ""
+  ],
+  "5c397c667f68d288006e68b76ee5c594dec0a4ecf82a5d7141e970873989d9fa": [
+    "exclude_topic",
+    ""
+  ],
+  "5d426c47ec371bf0a7489f785b0ac3f2475985268d82e8285fc57082b279f5ef": [
+    "exclude_topic",
+    ""
+  ],
+  "5e23920d3aabfebfb57c700167989e766bdd9f3c41d22a2af40e24664fca1460": [
+    "include_direct",
+    "Adaptive plan or load decision system"
+  ],
+  "5e4ef69a1db6135e9654b25e871d615788b726ea4923d84b21ca94f1109e160c": [
+    "include_supporting",
+    ""
+  ],
+  "5ef10364e91a845c9c28e673df5a7fbd11596ff5418242e8c42bbf2c9c250723": [
+    "include_supporting",
+    ""
+  ],
+  "5efbe96f8cdb2870e127f0d8989c317de97cb6569c6bfe3b4ba27d01ce6e1002": [
+    "exclude_topic",
+    ""
+  ],
+  "5f55bf040dcc4bdf2362c392a556abecef9cf6af2a19ef16299ab49d9568c15a": [
+    "exclude_topic",
+    ""
+  ],
+  "606979ea5bde5668abdbed3de66190c6482fbceac6ee2b9434f7b6c9d2de3613": [
+    "exclude_topic",
+    ""
+  ],
+  "609437dc810c9a8d76af02f908e2020492ffab380cb00694e1533c3cd699a26f": [
+    "exclude_topic",
+    ""
+  ],
+  "609cca4e8eb17608e45ab015a6ac6b09003b51d95e0f22bdba9bb328e8634085": [
+    "include_supporting",
+    ""
+  ],
+  "60b485f369ffd67d9ec49aa2f9c9f1d5fb091542fc39d6382993d802a7cf1d40": [
+    "exclude_publication_scope",
+    ""
+  ],
+  "6166d33e401fe16d174f8622afbc7a4686ca0878706432ac21d41710734fe8e0": [
+    "include_direct",
+    "Between-session monitoring-guided prescription"
+  ],
+  "618762f92e0b5678174b7e226cf1cfc2fd8e65bf3d56e870fcbb0267ea8d148b": [
+    "include_direct",
+    "Within-session dose autoregulation or comparator"
+  ],
+  "62d12023a35214a8a6866c04b8c22490cfe87efe3f0d3ece83aaa1ebeaf8afd3": [
+    "exclude_topic",
+    ""
+  ],
+  "6338709e576faea54dd79a4811223286ce4df5fc9b529f1bfb729349b94ba4d5": [
+    "exclude_topic",
+    ""
+  ],
+  "63e11456a4e878d11584bfa8f99a8f740dc669ec38f4cf5ff82bb58dafa2bbb9": [
+    "include_direct",
+    "Adaptive plan or load decision system"
+  ],
+  "6428701b8300fdb0adc4f5871da6275217b0a266175aa950528db0af511fe644": [
+    "exclude_topic",
+    ""
+  ],
+  "64c61b907621cd4cd53dcd129d8939530d8edf6703c7aed03a92f7f0c6416ad1": [
+    "exclude_topic",
+    ""
+  ],
+  "64d8074a6c50d3b7139b4c8a276cd98600dbf19248187d4a0f31462ccd0f4237": [
+    "exclude_publication_scope",
+    ""
+  ],
+  "65fa03430291ebba04e8d58fa83fd3c2003f45f2b65442f2ee42e6723682459e": [
+    "exclude_topic",
+    ""
+  ],
+  "66b8ce4fdc0766d2e653d269eb6867d530ba9078a67ce414d2dc20a3fcf8550d": [
+    "exclude_topic",
+    ""
+  ],
+  "66fa9904c1c55a876c692075c12a8a705c8dd98ea1cf44684f4f6be9db5e4bad": [
+    "exclude_publication_scope",
+    ""
+  ],
+  "691943a7e464afda626730c90902fba728f538cb91b1e2e6007fd95ba96f56b4": [
+    "include_supporting",
+    ""
+  ],
+  "695e0b786bcd8ba32d2639f5590e898a2f50862e11fec72a3bbbefd03e9ccc00": [
+    "exclude_topic",
+    ""
+  ],
+  "69e0ec797b9a19265996b06222c4ba85fd7346348983344a83f8716ba9647d85": [
+    "exclude_topic",
+    ""
+  ],
+  "6a1fe00fcf1e3632779d81feaf9a83e3fb3f097822d698937cdc9506f53a4069": [
+    "exclude_topic",
+    ""
+  ],
+  "6a4134a86f775e54b1881d0090532ff07ee938a2b05947398a56feba6d9ac459": [
+    "include_supporting",
+    ""
+  ],
+  "6a5fb0ec6c1e7517d947a145b94bc7ce2369959a1fb4441d679910ecbbeba547": [
+    "include_supporting",
+    ""
+  ],
+  "6bf4a2531963e6c1bd382d6e721f99e511b057bc69a50d6d3153f31059381885": [
+    "exclude_topic",
+    ""
+  ],
+  "6c0658bc2d61854c85816e46be5e85ce5a780fb139e99d099168bf2272feb1bd": [
+    "exclude_publication_scope",
+    ""
+  ],
+  "6d63e442b66d56c771bbaa2e48d54aa4733b80a73566700c40c0c395f055b6d6": [
+    "exclude_topic",
+    ""
+  ],
+  "6d987d95509a71a21d3bf917241f834fc9a5f21e783b151f6bfedd83985b0a86": [
+    "include_supporting",
+    ""
+  ],
+  "6f4b974441ee2ad0714b8b46e645f1f10d3019810231624c9209ca880b905096": [
+    "exclude_topic",
+    ""
+  ],
+  "6f6e7a7c29941bf60b884a9ff9dc35cc8dae0271c1c8effc1648d9171232bca9": [
+    "include_supporting",
+    ""
+  ],
+  "6f9b08817b703b9c4035e4ba72967a6cdf38eb26e59a830a20c400df27ee532d": [
+    "exclude_topic",
+    ""
+  ],
+  "6fc4672c73a539e9da71a6a91d118451e7a1eacb022e535368ea7f986e0b5dc9": [
+    "exclude_topic",
+    ""
+  ],
+  "7072702c25f668fa76fc89aa14bcdc790e4dc8f2bc161eb3741abb7f13b6551d": [
+    "exclude_publication_scope",
+    ""
+  ],
+  "7239e8dae1fbb0c4b698f1577d94c1fb12ea2cdb77a7dcc93c77243e1894c170": [
+    "exclude_topic",
+    ""
+  ],
+  "730525e63e71b2718bab1d21967aff8419edc314a74387462940e1846415fb92": [
+    "exclude_topic",
+    ""
+  ],
+  "732768d867e169fac95eb6594a290c07a78ce8c905fccd2fb2e9827d2428905f": [
+    "exclude_topic",
+    ""
+  ],
+  "73f0fb5da45224d24be4a1027f29114f951ec7786e577c098b16f6459bf6e46d": [
+    "exclude_topic",
+    ""
+  ],
+  "755be1a20a5caaab018579398f1ff02ab5c2174eda7613f13d02eab66b25c4a2": [
+    "exclude_topic",
+    ""
+  ],
+  "75aff71fe3c17efe6b9fc8e5a95ca73b0fe0e0a3d9ed23c3c8cbebcc88cf0e2b": [
+    "exclude_topic",
+    ""
+  ],
+  "75feccd18d7ffae0f125ebb611b7a15ede9bd2a1f9958cd4aa3d7e2047097ed7": [
+    "include_supporting",
+    ""
+  ],
+  "7728bab5d41a70f3e3de9785ab043891855ec742bd73de0f500d289836f4b9e4": [
+    "exclude_topic",
+    ""
+  ],
+  "7854ff29607f57da9dab3f32e19d80da3678c9365815d4af3204cc1a162aede7": [
+    "exclude_topic",
+    ""
+  ],
+  "7904f3c68c6619647c5308ddd8836eed0bad5e645b2810d3328fb04632a2f844": [
+    "include_supporting",
+    ""
+  ],
+  "791b13fed7de1f75e6d237ef08056aab28a830088e0d48c6d79047d2c07fe852": [
+    "include_supporting",
+    ""
+  ],
+  "798f7fa351c964c89f02115191b0353e32cd83fee5d5cd6d47cc083a07623acb": [
+    "exclude_topic",
+    ""
+  ],
+  "7af3d5dc200a40e15018b4525fd6f363943a82cc3cd59a35b405f884d8e161e3": [
+    "exclude_topic",
+    ""
+  ],
+  "7b17231afab22fcfd50399dbd48d2ab293bd79d0aa60258c3e698e05696d61e1": [
+    "exclude_topic",
+    ""
+  ],
+  "7ce7cea832e87f80421cd180cc40d21f5c0230806d475b3dc0206e97e774d27f": [
+    "exclude_topic",
+    ""
+  ],
+  "7d3bd642c2695f417b71b10659082a6a4528111e3349eefe28f877ae4c44e4ac": [
+    "include_supporting",
+    ""
+  ],
+  "7d8f69094ceec5ca8d11ea3fb78ac084f0fa63938e49c6e9f1be76279d42e99c": [
+    "include_supporting",
+    ""
+  ],
+  "7deda2fd42ca3d92f74be6492da23c042eaefec34918d417e616eb461f801a69": [
+    "exclude_topic",
+    ""
+  ],
+  "7e9a393c259021504a8d322f35b1fb322ac12ad8428ed14b0d8f2cf9c84cc07c": [
+    "include_supporting",
+    ""
+  ],
+  "7f707a2da663fe4dd2ca2fd9d004aa02557e2f5006d9f3d6e8e722be4c450fbd": [
+    "include_direct",
+    "Adaptive plan or load decision system"
+  ],
+  "8010ac70bda1ec46804c4aa5cf8530cc5509f42259c73b315598a7f55b838e86": [
+    "exclude_topic",
+    ""
+  ],
+  "804e44f5e567d175b579389339745bc6bdda131075e7212977ffda81e9b1c208": [
+    "include_supporting",
+    ""
+  ],
+  "80c4127cb23829ec4d63b16a49df68e3e87d6bbeb791c62d3a60943c70570a99": [
+    "exclude_topic",
+    ""
+  ],
+  "81935f14984cd1b2bb89c9a33383c5b004772645408a050b42f8645c5c811540": [
+    "exclude_topic",
+    ""
+  ],
+  "81e8e90ba80b3c93d53969f3150416599d6528f741e49da10414611596fd3cb6": [
+    "include_direct",
+    "Adaptive plan or load decision system"
+  ],
+  "8328787ab8bff6939a27bf9b0fd0d2fd6001c9b534b05d4a39484008131d6750": [
+    "exclude_topic",
+    ""
+  ],
+  "8353fb5f51d011b3ec7f3416826c197769ceb199320e931db5c3793c578b6397": [
+    "exclude_topic",
+    ""
+  ],
+  "8395d87545f16681294707ee1525083f11a4508a8fae090c992400c8b5c2a225": [
+    "exclude_topic",
+    ""
+  ],
+  "83df18eac5ccb71fd9ef9a03474301520c1fb8ba69fa2f1e6b2c3fc77c965379": [
+    "exclude_topic",
+    ""
+  ],
+  "83e0076987629e82b415b6e7e79a51a7b9b28aa02ed886f0cfaf6ceb0182b83f": [
+    "include_direct",
+    "Adaptive plan or load decision system"
+  ],
+  "846e6cf1aa180f93b7ea402a16fd5f4a1d76136ae4a6e93d9cad330dfcc7abd9": [
+    "exclude_publication_scope",
+    ""
+  ],
+  "84995a5c736b7fce6159519476e82d41e1d8da1cad423809f22e3f90178572ca": [
+    "exclude_topic",
+    ""
+  ],
+  "84e8c6452b4e19f68524ee810296e983dd2b41047831dc212225dd3d9c67b4d3": [
+    "include_supporting",
+    ""
+  ],
+  "852399a648f6adc6932446f770b3076e7caecd7cca0f9ab17f6c7decc971b883": [
+    "exclude_topic",
+    ""
+  ],
+  "865a4c0ac29ca0493f8b6a0928499a7708dcb67575164e0525e81ae2c6ddeb67": [
+    "exclude_publication_scope",
+    ""
+  ],
+  "86fb9339b6a31d697f01b80a706ece5b22bc6aa8d0b32e226042c7721b803c69": [
+    "exclude_topic",
+    ""
+  ],
+  "877ae8df97ac620d1dd8323c7dc4c015785e1be075435dff7baca84f5ffb26e8": [
+    "exclude_topic",
+    ""
+  ],
+  "87cb65c9b29f782bde2258e29409780621a7df5ea2944f234c6c5447bab9e1a2": [
+    "exclude_publication_scope",
+    ""
+  ],
+  "88b8b4a341f5d9b50faae9a6c635fe12d1fff49065d3e012fe7ab473ec2328b6": [
+    "include_supporting",
+    ""
+  ],
+  "89219d5acd92c25bd45442d2d3129cd27a8860244a500bf7605c7d720e4ff74d": [
+    "exclude_publication_scope",
+    ""
+  ],
+  "89a04ac184bd56885fdf9f4649b5cde0389105681ee183b4da11fbaad33b37f8": [
+    "exclude_topic",
+    ""
+  ],
+  "8a52775f08d9e4857dabb3aa13a44539828204b557b283da9cfe7891dcddbe04": [
+    "include_supporting",
+    ""
+  ],
+  "8b0629b1dd949b0b06b9242a0abe51690af3d00bc8874107ed4a11cde312396d": [
+    "exclude_topic",
+    ""
+  ],
+  "8b31cff92cc68574661f0e70de94cda904baa3785311496e53ef2c823ed83735": [
+    "exclude_topic",
+    ""
+  ],
+  "8b49bc01dce9aea734bed89876922f52439078d9738bf5e79b71192d316dda70": [
+    "include_supporting",
+    ""
+  ],
+  "8b6ba84c30d14d8fa1b3489ec79d09be76d42fc64e4225c62e0fd44ca91c46fd": [
+    "exclude_topic",
+    ""
+  ],
+  "8bcc4f87f7a7e81faa1228f477c287eae252586ffc90aeab3dafdac0e7a4b30f": [
+    "full_text_needed",
+    ""
+  ],
+  "8dde194aa12f3477f77d4c53d8fec953e669c72fa18ed0875f590b7f561cc3ca": [
+    "exclude_topic",
+    ""
+  ],
+  "8e26a10de72b43529c610d5e3a4a89f5b7fa0a7dd04b617ad5b9063e254922ac": [
+    "exclude_publication_scope",
+    ""
+  ],
+  "8fad1616add415c0b03eb576143b027f8df4b4c9b5d1583ae6b8940ef82daad7": [
+    "exclude_topic",
+    ""
+  ],
+  "8ff1b2bcba19045a39c0751d58462e4d14631ea88f3e037b765ace30050fe3d8": [
+    "include_direct",
+    "Between-session monitoring-guided prescription"
+  ],
+  "903d44717b7c54d96d5b4e8547320ab4f645d6fdcdb9974a8aea31dbc0f2a683": [
+    "exclude_topic",
+    ""
+  ],
+  "90aa993d6b4e4f03193da699ff56dd5d3a19a3344bac225bf508d86ee4844c27": [
+    "full_text_needed",
+    ""
+  ],
+  "91980b8bb65508e48b572ec03dd0ce4b83abd25a4da2d02d8453118cb4d7092e": [
+    "exclude_topic",
+    ""
+  ],
+  "91a6e8a9bbcc97b855cccf4b2fbe5121dc2357e433a432442d485e1289ca7ef6": [
+    "include_direct",
+    "Adaptive plan or load decision system"
+  ],
+  "92c644da6757acb05b6153af148bc0fc5cc6c5cc2651bf94d1b433dcf483bae6": [
+    "include_direct",
+    "Adaptive plan or load decision system"
+  ],
+  "9307bec689f836f9bbd9b80df53e31bd1b9c91027f569bcc454ae4db828b1228": [
+    "include_supporting",
+    ""
+  ],
+  "964d8ca4324efb95c3427e1935680422e0c86d724d4d61e2d8506df47d952a66": [
+    "exclude_topic",
+    ""
+  ],
+  "976f52fce2de0a31d7748610501f59e26684638df5c6196e24765b0a386a5867": [
+    "exclude_topic",
+    ""
+  ],
+  "97948d1d7e31e9cac07bb263be239554b7db0e1c3956c6c940a5191df240d635": [
+    "exclude_topic",
+    ""
+  ],
+  "98abded85deeed522aece860e2d2b7a077037c78e238c0e81eb44fff95f4d4fd": [
+    "exclude_topic",
+    ""
+  ],
+  "995497c250dffc55e7590ab45082c1ee49eb371e18adcb1b808d62890a25d633": [
+    "include_supporting",
+    ""
+  ],
+  "99713686097551732e93e5b8bc399965c761a361ae890450b7c7825002db3acb": [
+    "exclude_topic",
+    ""
+  ],
+  "9a4ade302d4e63340367aa42f51107a6fc053faaf4da4a56b6a6d2474783afd6": [
+    "exclude_topic",
+    ""
+  ],
+  "9b5932c9f83316367f0dda06508eedebbea455bd26edb1248f5b3ebb80644e20": [
+    "exclude_topic",
+    ""
+  ],
+  "9e6d00101a6ccdba2ac246dbff4927f61466ee471d9b3c5ff5c49855b670395e": [
+    "exclude_topic",
+    ""
+  ],
+  "9ebd0179ec7c0126b6da28799308680c45d46acc01df9471cc911893a2287483": [
+    "exclude_topic",
+    ""
+  ],
+  "9ec3b39b164d2391204331b9164662aae8e823b924ed40efa8d960cafb38b76c": [
+    "exclude_topic",
+    ""
+  ],
+  "9fbfebe936cf396fc046c0531fec72ace3216580cae852fb07c6e8b985dc5722": [
+    "include_direct",
+    "Adaptive plan or load decision system"
+  ],
+  "a02aa3bb87894085b6da0bf5b24c2db57fbe50caf83a07698e5bc978492189f1": [
+    "exclude_topic",
+    ""
+  ],
+  "a0f90221d16b9e62ef40c506b801fe7d31bc68a03e41df57870f2d76b303f2e7": [
+    "exclude_topic",
+    ""
+  ],
+  "a12f8c27a52f1920f220b9b2b9546b23c0d5be11856b00c9bb8138a5a2c7835d": [
+    "exclude_topic",
+    ""
+  ],
+  "a1c1f353670a150211023c65fc023f800eff4630f7467df09cbcdee1f6ab02e3": [
+    "exclude_topic",
+    ""
+  ],
+  "a25cdf578fcf64e4394aac209de5bb5c2408e798e04f7d910aa86a79511ff2cc": [
+    "exclude_topic",
+    ""
+  ],
+  "a297412fdd4fdc6420f621eda868b32fbc23deccc8c8dfc61d10a5e97694facc": [
+    "exclude_topic",
+    ""
+  ],
+  "a35d7b9d3b1797507ded512eb36f56bd3e8aa10c13f1d1541fbf02f092912f37": [
+    "exclude_topic",
+    ""
+  ],
+  "a4152149747ac20fe15a7cef25e53b7add08020b103ad559dd1f9e898a978aa1": [
+    "include_supporting",
+    ""
+  ],
+  "a42abe99c0b3c9e77b7750efc1561b6566ae9d1c7a6f0ccf000104cceb0ad594": [
+    "include_supporting",
+    ""
+  ],
+  "a4837638620339c5e2be8edb1612336310b9c64aae10a84841c5b1d20ff7a3fa": [
+    "exclude_topic",
+    ""
+  ],
+  "a4a8f29cc1914764791dc4144b57d575815245eb7d0a4faa8f85206c46301ab4": [
+    "exclude_topic",
+    ""
+  ],
+  "a50ae5ca2062d98953e0610d743909b64761f05b53d85235ad56b81c9e41569f": [
+    "include_direct",
+    "Adaptive plan or load decision system"
+  ],
+  "a61774f4cf67c205053177956bba1fea8e5c6c4719283438144e11334012cbe6": [
+    "include_supporting",
+    ""
+  ],
+  "a7f107d6ec608529258a75c6d274698cfd8851e871b2ba8b8448089e33258141": [
+    "exclude_topic",
+    ""
+  ],
+  "a8b57fa995a27ba116cb3964ad3770d248cbd8e70bc0bbd9eb1871833570d37a": [
+    "exclude_publication_scope",
+    ""
+  ],
+  "a962c596e897cda6a948fd360a2f16515ffcf8399c177adc9d2ae65da0c1a485": [
+    "exclude_topic",
+    ""
+  ],
+  "a96e166ca8a3effeec0d7e9187f3612b214fc265a3aebb2451ac2a4df1b34abd": [
+    "full_text_needed",
+    ""
+  ],
+  "aa1b0b2bdeaefc5c4254fd6789fd3d8a6af962d27222598cdcd28c4470f30e5c": [
+    "exclude_topic",
+    ""
+  ],
+  "aa1b3ec0f9f39cc33cc2e9387a14c7a3ee3641ba45881f7c57ce8d46117d03d8": [
+    "exclude_publication_scope",
+    ""
+  ],
+  "aa49fe15b14d9a7acf69cd944747ff791de47ee193889935f0985f4576c536c3": [
+    "exclude_topic",
+    ""
+  ],
+  "aa61181a05ff7c2b475fcc8a4e286aac5f5fd6365d19186597c80f6c876efb21": [
+    "include_supporting",
+    ""
+  ],
+  "aa72fb52914920c44fba5c086501541ee18d786d8652fa7c42b39a48f3c6ff12": [
+    "include_supporting",
+    ""
+  ],
+  "aa74c836c9d9e086d53cc2ec07afb1919c796e4968e01662b62b727bce4eaef7": [
+    "full_text_needed",
+    ""
+  ],
+  "abf6b114751df449cebb9ae4893682ceda3a6bba2755168aeb1713b885241864": [
+    "include_supporting",
+    ""
+  ],
+  "abffb498e537b7569d55344d635077427334b0f8ebe19a922a82d18bf661f1bb": [
+    "include_supporting",
+    ""
+  ],
+  "ac55032a42245977f5a75262603092d113dfc55d0ee110f55bb6cf80a0ab7e99": [
+    "include_supporting",
+    ""
+  ],
+  "ad08a59cd5b737e3882ea1a26278710282efda9231e70fd0dfe761d3c4144088": [
+    "exclude_topic",
+    ""
+  ],
+  "adbd322019aceb84c8ef77fa669b50fe44c17a4da47656ee5030e6528d6aaff3": [
+    "exclude_topic",
+    ""
+  ],
+  "ae2144f2eec9dcd3ee4cbb7092253c5bf5391a1cd81c7c8b85770441778776ab": [
+    "exclude_topic",
+    ""
+  ],
+  "ae614a42273bbc8ce02d666fe21ea12907b9ccc1867bb7a603e0f662fa13b1e5": [
+    "exclude_topic",
+    ""
+  ],
+  "ae7620d821fd1bf4c52e0e1e6eb5d9745328b77461e7dfe2d165edd27edf9d4c": [
+    "exclude_publication_scope",
+    ""
+  ],
+  "ae90e52aacb4a64bdf0fd5b98d11495af14f58e62f28c9354ffdcf1bcf27e7f0": [
+    "include_supporting",
+    ""
+  ],
+  "aff128c553da92445a2bafb42121f9fff5c65d1c7733c8ff28fe4f4c159a06b7": [
+    "exclude_topic",
+    ""
+  ],
+  "b04e692084898ceb6210fdb457e49c9fb3333c56e98ea1cbcdaf85fb376cf494": [
+    "include_supporting",
+    ""
+  ],
+  "b09f613e59d81e449cca2b4696ecfc7be51242fe233a80fa4f54b14255393ea0": [
+    "include_supporting",
+    ""
+  ],
+  "b0f8a846b04f89b5bc4116412a456886418c9b9fe1e36aeb8c90257674fc9df9": [
+    "exclude_topic",
+    ""
+  ],
+  "b1aed685d81df874313910c0edab0e7d22046164a349ac34bf6192c395c091a1": [
+    "exclude_topic",
+    ""
+  ],
+  "b253167984c17aadc6a319739c7fcf80af06e30bee686f0cdef71dc607d5a575": [
+    "exclude_topic",
+    ""
+  ],
+  "b29085302843144b018ab6ebdadad4cc17daacd82e88af98f49616fe93e78ddc": [
+    "exclude_topic",
+    ""
+  ],
+  "b2973d254caf2fd9a9956ea8e9d7c76f07a1ba8f8700d3f83348e5b5dc5175df": [
+    "exclude_topic",
+    ""
+  ],
+  "b3084e2288cf013170891372110c2ceb5309830b8972d0ea6939cf72a8ec44a8": [
+    "exclude_publication_scope",
+    ""
+  ],
+  "b3bf5b29b697304932243e288f8d2334c881cf5c0d006e6098a5a8b10f40fda0": [
+    "exclude_topic",
+    ""
+  ],
+  "b4845f5ad944e4f6ee9277c23b9f2338206ad3b8dfe8523db2fe2071fcb902de": [
+    "include_direct",
+    "Between-session monitoring-guided prescription"
+  ],
+  "b4b46937029cd0a6b520ae8db7e0c38c7de3e41d80524d2406f2146f87579333": [
+    "exclude_topic",
+    ""
+  ],
+  "b6d1e1f2215fac07de5bf9851d841dad354eed4b62ed00be3df707081ef36ac3": [
+    "include_supporting",
+    ""
+  ],
+  "b71862433bd5acb6592ee61afa699aa93866891cd2f7a95b7fe3742d8c10cf45": [
+    "exclude_publication_scope",
+    ""
+  ],
+  "b7cd4522fca031d5e8c52868141d5f02522ea9b36c74ca4617538b796b9f9160": [
+    "exclude_publication_scope",
+    ""
+  ],
+  "b8e5b335d471980140dd187f6986b55df7a9fa0b742597e5187f62455f46c2aa": [
+    "include_supporting",
+    ""
+  ],
+  "b8f7a4644441875853bf20ee456b4831a35d0b205dbf1d051620bc8203ef251c": [
+    "exclude_topic",
+    ""
+  ],
+  "b98f31f3d63515b5ac7c21ace8215ff27d5d7a42bb6ee86ef0a34a44f706bca1": [
+    "exclude_topic",
+    ""
+  ],
+  "baf8e56f3f51ed3a69f752037abf5989751f414fd33dbadf67bcb580aea1c174": [
+    "exclude_topic",
+    ""
+  ],
+  "bc3f78e48ae2580186ac4cc5a2dc198872e9523c4ce51addbef23960639ab1e1": [
+    "exclude_publication_scope",
+    ""
+  ],
+  "bd4f1bbf16e3e9b5d9b8afbb6b3793bb235eb46154787e421eaa85fceb11fc89": [
+    "exclude_topic",
+    ""
+  ],
+  "bda24194068750dad689c109d10aa45f0f217cb68fecdd3234e816a86d7743db": [
+    "include_direct",
+    "Adaptive plan or load decision system"
+  ],
+  "bef294b66f7cd83b24a106606d8c30a1ec30f97cad9c2b515b11d6cbe8b34965": [
+    "exclude_topic",
+    ""
+  ],
+  "bf239113e7dd8320890e3c04dac0c4b11e80eb83221dc8294805ff8f1bb3112f": [
+    "exclude_topic",
+    ""
+  ],
+  "bf67494ad9e535c6ccf378ff3abe2b24f24066ca149214258c55f663fe58c4f0": [
+    "exclude_topic",
+    ""
+  ],
+  "bfd45adacf56d457304b8634c21d51c3d05c57651920b65d490d2536b0bfb6f1": [
+    "exclude_topic",
+    ""
+  ],
+  "c00d785658254b2eab47db37e98b70153f220cbe6bca37363a417079f420c306": [
+    "exclude_topic",
+    ""
+  ],
+  "c2c51860c38f1fd9500de97bd1ca586c4deb12278efbbd433362c0ade54da306": [
+    "exclude_topic",
+    ""
+  ],
+  "c3be1d2c4bbd902d27142f64cff06906df9645ab3f136b893e8af9206ae35a6a": [
+    "exclude_topic",
+    ""
+  ],
+  "c3c11b9750c1ce63dd47ec9c358b120c3e3f8d00b4b13e62bb6e8c6ee63354c8": [
+    "exclude_topic",
+    ""
+  ],
+  "c4f48b7702fda50925f0002102a4c36167f06f021ccc58ba3231b0294f8d3070": [
+    "include_direct",
+    "Adaptive plan or load decision system"
+  ],
+  "c5d655b7a774fcc10605337148423e64317bdeddb0eb9e8a84b29b171b8fe7a4": [
+    "exclude_topic",
+    ""
+  ],
+  "c6da057742bdd2276a69e3831eb42317bb99fe96122adf6d91ce56d701782439": [
+    "exclude_publication_scope",
+    ""
+  ],
+  "c7d53546b906556d02ac363b24cd8f55079b969a5648e9f98175e4d7ff277555": [
+    "exclude_publication_scope",
+    ""
+  ],
+  "c9202245e97d4675176ba81fba29ad16e9e98f44b42f2a6f350763e54d6b977c": [
+    "exclude_topic",
+    ""
+  ],
+  "ca5355e252f22151d8ea041f977ede4040a6fc176ef857cd763b7f7eca08d4ec": [
+    "include_direct",
+    "Adaptive plan or load decision system"
+  ],
+  "ca7bc80943c6c5f2ad7c6c8fac81fce6686b29f176062a0a0209b09b0c850c23": [
+    "exclude_topic",
+    ""
+  ],
+  "caf32f188bdb0d53d3af12026c55aa26310dfd402d2ee0d6e431bc7526ad5a74": [
+    "exclude_topic",
+    ""
+  ],
+  "cb1dae754ac8ee8bba7edbb31fadddb2c0c201145e5747707279f460503770f6": [
+    "exclude_publication_scope",
+    ""
+  ],
+  "cd07891bdff92799ab4ccee67fb90071c2cf12757f92761ecd9e529985e01469": [
+    "exclude_publication_scope",
+    ""
+  ],
+  "cdc651e04300ec0aea3d396625331d3451ec6e84469d80daead195cdce0b9acb": [
+    "include_direct",
+    "Within-session dose autoregulation or comparator"
+  ],
+  "ce6d6526f58746faa61e93f0040dfc9a224406c327040ea1098a0f0fcee4bb70": [
+    "exclude_topic",
+    ""
+  ],
+  "ce9130b085bc69247b5a7a66be9574d56e15cb60babcd5e06ca7060c01edfdc1": [
+    "exclude_publication_scope",
+    ""
+  ],
+  "cec66746623ec71a8c846982c21b0dcfef8660bed268a9b3c642f0dff7c6532a": [
+    "exclude_topic",
+    ""
+  ],
+  "d0819e05f7f22cfb33e0280410aa331821ed123605ef5d74cc8b108f554ba417": [
+    "exclude_topic",
+    ""
+  ],
+  "d10d7240dc18a9e673d52c5a0c3162e15b803c8ddf08e6ce1ef44b4dd0a99cfe": [
+    "full_text_needed",
+    ""
+  ],
+  "d23426deba4b51064af8d8d35a4027895de92751d10033c203b52a86294e3d79": [
+    "exclude_topic",
+    ""
+  ],
+  "d2ad8d24ea35e3b0c568b4ada8de62bf373d644725749273cd5d884afc8d4c5a": [
+    "include_direct",
+    "Adaptive plan or load decision system"
+  ],
+  "d3e7271d692f2cb28147a8f4786fa888e281db46d5893631c186ad145d07fc82": [
+    "include_direct",
+    "Adaptive plan or load decision system"
+  ],
+  "d47b7ef9e052a1d5b795c193d9355e3082ff10cbdb7e936f017bbfdc626c0825": [
+    "include_supporting",
+    ""
+  ],
+  "d4cf5d1687302da129b64b9441d3b767b6df4f1700243d61a1fdb95bbf2ea5b8": [
+    "include_direct",
+    "Within-session dose autoregulation or comparator"
+  ],
+  "d4f2eb3f888503d614388b00cf2d9307e1afbb5d56d8de8f063077a0b30b7f1f": [
+    "exclude_publication_scope",
+    ""
+  ],
+  "d5318c8cc7a1f4063cd57e2425ef3746eebd2655412dc3c79a987900c479638f": [
+    "exclude_topic",
+    ""
+  ],
+  "d8c02acacd17551774a7444cdb0d9cdd24dc4d3c5497e752dbc686228610148c": [
+    "exclude_topic",
+    ""
+  ],
+  "d92a0dfbee83450ba1b0490a4d025dc3f999a2141b158e9e1b00d62edcf06a7a": [
+    "exclude_topic",
+    ""
+  ],
+  "d983ec108ffce1fa8afe42db2c253a8e31319bb918eba88200cfa8588315ccb2": [
+    "include_supporting",
+    ""
+  ],
+  "d9b6115f75380a6af8681d81a841dfbd419ec2b15ca05d512383a5c6f1e8fde4": [
+    "exclude_topic",
+    ""
+  ],
+  "dcca92eae75df54ad98200da88b97c57ea88c4e37cea499681aac333e2680a43": [
+    "exclude_topic",
+    ""
+  ],
+  "dce23e771bf703c1383d97365b9cc2d3a96d9cb8913008dbba04bb6903fdbc83": [
+    "exclude_topic",
+    ""
+  ],
+  "dda41ad6e5303efdf63c994d75b67eee599e4fa363034482f9a46ea34dc60e4c": [
+    "exclude_topic",
+    ""
+  ],
+  "ddd3156d7b868716d67d56539e7e82f7a4851d5a854d2353b2cf5799f56361c8": [
+    "exclude_topic",
+    ""
+  ],
+  "de0317c828ebca94c169e8176d2e40b792cbe521877eea0742908957b4eb6135": [
+    "include_supporting",
+    ""
+  ],
+  "df021bb64893d0ec37fec80734d71b72a32ca661b615b88c258cadff8e97e8e6": [
+    "exclude_topic",
+    ""
+  ],
+  "e027dc0c7f18df85e59a134d1635d8fe4c4553aa6742570800b9b8d152f4f9d3": [
+    "include_direct",
+    "Within-session dose autoregulation or comparator"
+  ],
+  "e045d4fb8f51a40b8c79a6ad4bf0836c8137ac5efb60feb1151044c32908da51": [
+    "exclude_topic",
+    ""
+  ],
+  "e06d50228681fa3785fa4c62b87ea65d7c4f3e420039498ee7d3f7fad23a97fe": [
+    "exclude_topic",
+    ""
+  ],
+  "e072565292044a8e663431ec44c72229b361a2df7db06e21543ecdb43240cc64": [
+    "include_supporting",
+    ""
+  ],
+  "e0c8c7f63eb97e3bd1cba02a354fde8c2851c2339f333857c9d0a1e5805f30e1": [
+    "exclude_topic",
+    ""
+  ],
+  "e0c93f664bccc5e4e67c770ac2d1ba6945d295c520c7545512387a37cc84ad51": [
+    "exclude_topic",
+    ""
+  ],
+  "e0d45cfd5f090ea68840b0dda1a70f42325de0478e269437643534cd6e3eea75": [
+    "exclude_topic",
+    ""
+  ],
+  "e17fe1561fc8f36cac6414579295b8427840ed39c7014154146bc22b8120d3d4": [
+    "exclude_topic",
+    ""
+  ],
+  "e371c09cce2a7750891d10f5c2995fbb6ac59cff433e8dbddf83fda1869fa821": [
+    "include_supporting",
+    ""
+  ],
+  "e3b29fce8113861107f42cf94abd1b95cd19106f301f82ba7b73b92680a1612f": [
+    "exclude_topic",
+    ""
+  ],
+  "e45551be85275714ff269e00ad0b89ccd09e8a902a4b92cf196d95be7af03057": [
+    "exclude_topic",
+    ""
+  ],
+  "e474e3d29ed04e6012aca3dedd350dda7b7d191bed741a32346fba7221bb158f": [
+    "include_supporting",
+    ""
+  ],
+  "e5126054a64ecd1d35dd42695564282f9e59b76578c5c356f7540d68d541240b": [
+    "exclude_topic",
+    ""
+  ],
+  "e5306aa053a9236bb98dcd890761ab294e428af01a80d1f7afa551bbdd347303": [
+    "include_supporting",
+    ""
+  ],
+  "e6d8aa4dfe1f973c05d496013c117d169c38c65d0c6c53586f88052faf449973": [
+    "exclude_topic",
+    ""
+  ],
+  "e740c9ae1c2775b6e14ccefd731aa7d1d46c1d582537131ce647f9999008b205": [
+    "exclude_topic",
+    ""
+  ],
+  "e83fa60f575d101a5041ccb76b94f55b7a87956e0c0b5cc169acbd797c727319": [
+    "exclude_topic",
+    ""
+  ],
+  "e9e665e169a2bd061f22ca65ed25172e071009f9c1ba7e95edab9b980c987b00": [
+    "exclude_topic",
+    ""
+  ],
+  "ea69d2f3e3383d8c8db87b4108b1d53aa981fb71562fffa5ac320c1347f2c6da": [
+    "exclude_topic",
+    ""
+  ],
+  "eab3109901b4f686ef1cdf7bdebc7d86d5b092b89bf4ff2d4f86e65de107a6f1": [
+    "exclude_topic",
+    ""
+  ],
+  "eac57ebb4479c455417c85d11762bb0d3c6e1cff0f03740c71c96354f6c0da48": [
+    "exclude_topic",
+    ""
+  ],
+  "ec3bed13f1e7e079b1d66cf61871a2f7b6c945a18a9be3f0ea487c858fc0005a": [
+    "exclude_topic",
+    ""
+  ],
+  "ecb7a168fb83617bc6d8dbce4a4cba0ce2871c2aeed0fd978e121e11d1095627": [
+    "exclude_topic",
+    ""
+  ],
+  "ed9cfdedfc757a9a4826a567df02df3eccdd5930dbca415ad1a7790ceff22cb0": [
+    "exclude_topic",
+    ""
+  ],
+  "ee9b768edd82a9229be44a3b69bba48bed899384505cc97d99d9250f7144f01a": [
+    "include_supporting",
+    ""
+  ],
+  "eede612cc2d23e6433fa2db93bd5d4ed9df9bd578bcd8f126cafa8d27285fb77": [
+    "exclude_topic",
+    ""
+  ],
+  "ef054283f4b75666f42c69f64edd8e2687797635d37d25de19e18bd737b79c5a": [
+    "exclude_topic",
+    ""
+  ],
+  "ef57ab964b4220bbd26b57798f78190d25e4aa9b9016fc385e88161f9cc7e115": [
+    "include_supporting",
+    ""
+  ],
+  "efeacf6ddf1117a5884651fde15aa0d3680475449af959e09a2310726fb594e7": [
+    "include_direct",
+    "Adaptive plan or load decision system"
+  ],
+  "f0788b16cc99b58da960b16e4cbe5a467d7bd7c7611d305a5859a6ab13524a8b": [
+    "exclude_topic",
+    ""
+  ],
+  "f1db87a376d3af23ac87136623879a867c20fe1a5e1b5a9c991b92d7f5877705": [
+    "exclude_topic",
+    ""
+  ],
+  "f1eacc21326793c8fde51dafe2b23848d2ea3e8d40bc0bc8cf9014c04ce326d9": [
+    "exclude_topic",
+    ""
+  ],
+  "f25f784124b45588aa505edda3fcb743282b202cf2b6acc8f37fe2b062d1b07b": [
+    "exclude_topic",
+    ""
+  ],
+  "f27cfec802364ee49b8d17ac94bd0c1b3ee21e726e2d9767a51c609388ed4c0f": [
+    "exclude_topic",
+    ""
+  ],
+  "f2a0a094c31580584b5288c92c0a58a2c95aac2d45f763008b8db635cf455923": [
+    "exclude_topic",
+    ""
+  ],
+  "f2b19988568ba6a82f3af4347ff267fa9c0635b4ef0566209089245d274dd0cb": [
+    "exclude_topic",
+    ""
+  ],
+  "f2dd99d102f7dc67f5d65586a61e0b8b80d7dd941bdd543500af6955298a4464": [
+    "exclude_topic",
+    ""
+  ],
+  "f4aa97b2e25c148d914c0e62a94a261af1f8813b7d24d7776518d63a16002b32": [
+    "exclude_topic",
+    ""
+  ],
+  "f55c6550b413150232f7da74393491a6768f34663a295c2e719780a0a5c58cc6": [
+    "full_text_needed",
+    ""
+  ],
+  "f5742d48f53dcbe0f6f34d50beecc9b64921cef35284d97faac7efdd8bb369a4": [
+    "exclude_topic",
+    ""
+  ],
+  "f59970c8a9bd244f3de94ea1de5d49f2f9041cca210017665f16ac0cd8a42d64": [
+    "include_supporting",
+    ""
+  ],
+  "f60442be8b9f68db40d0ca96dfdbd2cc09ffba0d2666065d569167f16c265233": [
+    "exclude_topic",
+    ""
+  ],
+  "f64b85b9966d0e180f9b02a9c7f21ae6074d35c9cdde8cd98d3466430d6b10a8": [
+    "include_supporting",
+    ""
+  ],
+  "f732a3c2f8ad5fa4c204399249207478cd7ad00fc64430494dc9aa79edcae7ea": [
+    "exclude_topic",
+    ""
+  ],
+  "f796ee8a1ab36a8a41efa09936bc98e5470a6303cc726399fdc446bfdb16a941": [
+    "exclude_topic",
+    ""
+  ],
+  "f7b1e96a127a5160dcbf7a2fd5308ed1be785925253c80d1dabbb51da1afe8ec": [
+    "exclude_topic",
+    ""
+  ],
+  "f98cd292260ff028f93a22d8973b888e038265f20e27f85a9d0f96ae82f6763d": [
+    "include_supporting",
+    ""
+  ],
+  "f9ce114d77533f0f4d89dd7acb6f8ad2f3a8c399a200fa230fbbcba724a347cb": [
+    "include_direct",
+    "Within-session dose autoregulation or comparator"
+  ],
+  "fa0deafe69d7acd5d610f5fc758aec5f96f4c3ab75f37eb393a111c33a279c8e": [
+    "exclude_topic",
+    ""
+  ],
+  "fa32396d3abf3d3a4a6a316803adda1ff359bd9683927b0d121e0a908a908bc9": [
+    "exclude_topic",
+    ""
+  ],
+  "fa346e16543f250be90cebbe77fb48d071f04865133d57e08331ded3e6ee4598": [
+    "include_supporting",
+    ""
+  ],
+  "fa5ecca728ed88554e5e57d2daac449d5f296e73da6267073fc4eade3070042c": [
+    "exclude_topic",
+    ""
+  ],
+  "fb5c6bb2da5d9a8cdc4ed8c2ea88baeb4e0cfb8ede776e476cfaba25f5d23b05": [
+    "include_supporting",
+    ""
+  ],
+  "fb5e43e2763b38ab1ab4bb3604f9226ba46d865c309e25eddc5908b2174b27c6": [
+    "include_direct",
+    "Within-session dose autoregulation or comparator"
+  ],
+  "fc6464f428ebbf030ae85607f4ff634eeeb3362e53b831de5e56360848f715ec": [
+    "exclude_publication_scope",
+    ""
+  ],
+  "fca327ff5caea8c176a1fff51288bdde982f469ad8bee66274941d847aa3a321": [
+    "exclude_topic",
+    ""
+  ],
+  "fcdb753fd1dac56159127b76e03497582a8ac695456ced76c79dbaf1471a942e": [
+    "exclude_topic",
+    ""
+  ],
+  "fd3f85306981cf614d562b3886d0fe7b1d276829f834587b86e0cb381a431d74": [
+    "include_direct",
+    "Adaptive plan or load decision system"
+  ],
+  "fe0a72b8ac5b35d2081987596aa2771a9f61e99f1c5ce0b597127cbf796c766d": [
+    "include_direct",
+    "Within-session dose autoregulation or comparator"
+  ],
+  "fe44ad8b1d6c0bc1bd21bbe93acc1d986e8f57f111c8ee7c23f5d8acbd6e7543": [
+    "exclude_topic",
+    ""
+  ],
+  "fec3cfabb7e6fcdcb9afe1bb28344090d7406edad71dee3dd75f14888f9c585a": [
+    "include_direct",
+    "Adaptive plan or load decision system"
+  ],
+  "ff422405faed9568ee55984417f59c14e5e5358b34cb7d68f9caabc81089b365": [
+    "exclude_topic",
+    ""
+  ],
+  "ff75a504d2151c02945b54c1fb78b365130cbd62c9fe4e06f37ba66321108aa9": [
+    "include_supporting",
+    ""
+  ],
+  "ff9143e91a3211424c24d117d5c7ae4ae0dd3c6e8e61c3d8b746248e011f6910": [
+    "include_supporting",
+    ""
+  ],
+  "ffdd3a3ed440fbb0f67c12605710b174d11b4a21a18b098d62816bf62bb1e86c": [
+    "include_supporting",
+    ""
+  ]
+}

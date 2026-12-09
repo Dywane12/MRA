@@ -7,7 +7,11 @@ Companion repository for **Mapping the Literature on Goal-Conditioned Adaptive T
 - [GitHub Pages publishing instructions](docs/deploy.md)
 - [Frozen aggregate reference values](data/reference/report_aggregates.json)
 
-## Start here
+## Start with the CSV rebuild
+
+Follow [the CSV reproduction guide](docs/csv-reproduction.md) to regenerate the results and charts using only the two Scopus CSV exports as external data inputs. Use the separate historical CSV pack for a snapshot-matched test. Keep those exports out of Git.
+
+## Public aggregate replay
 
 Use Python **3.12.16** for the tested configuration. On Windows, use `py -3.12` to create the environment and `.venv\Scripts\python.exe` instead of `.venv/bin/python`.
 

@@ -2,6 +2,10 @@
 title: "Reproduce"
 ---
 
+## Rebuild from the two Scopus CSVs
+
+The repository includes a CSV workflow for recalculating the statistics, keyword matrix, communities, and charts. It applies the archived screening decisions shipped with the code. See `docs/csv-reproduction.md` in the repository for the command and export fields. No intermediate R or VOSviewer files are required.
+
 ## Public aggregate replay
 
 Create a Python 3.12 virtual environment and run:
@@ -14,7 +18,7 @@ python scripts/reproduce.py
 
 On Windows PowerShell, activate with ` .\.venv\Scripts\Activate.ps1`. No Python packages are needed for the core analysis. The script reads frozen aggregate reference values and rebuilds the keyword threshold and community tables without accessing Scopus. See `build/results.json` and `build/keyword_thresholds.csv`.
 
-## Independent rebuild with authorized data
+## Historical BibTeX rebuild
 
 Keep the original exports and the report's local analysis files outside the public Git repository. The detailed commands, file names and stage-by-stage validation are in the repository's `README.md`, `docs/reproduction.md` and `docs/queries.md`. A new Scopus export is a new snapshot and can yield different values. Automated replay uses the archived screening decisions, so it does not resolve the ten papers awaiting full text.
 

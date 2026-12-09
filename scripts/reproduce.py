@@ -119,12 +119,28 @@ def extract(directory):
 
 def main():
     ap=argparse.ArgumentParser(description=__doc__)
-    ap.add_argument('--private-dir',type=Path)
+    ap.add_argument('--private-dir',type=Path, help='legacy BibTeX replay')
+    ap.add_argument('--query-a',type=Path,help='broad Scopus CSV')
+    ap.add_argument('--query-b',type=Path,help='focused Scopus CSV')
+    ap.add_argument('--charts',action='store_true',help='render charts from the CSV run')
     ap.add_argument('--output',type=Path,default=ROOT/'build')
     ap.add_argument('--write-reference',action='store_true',help='create a new reference explicitly (private mode only)')
     args=ap.parse_args()
     ref=ROOT/'data/reference/report_aggregates.json'
-    if args.private_dir:
+    csv_mode=bool(args.query_a or args.query_b)
+    if csv_mode and (not args.query_a or not args.query_b or args.private_dir or args.write_reference):
+        ap.error('Pass both --query-a and --query-b without legacy options')
+    if args.charts and not csv_mode:
+        ap.error('--charts requires --query-a and --query-b')
+    if csv_mode:
+        from scopus_csv import extract_csv
+        try:
+            payload=extract_csv(args.query_a,args.query_b)
+        except (ValueError,OSError) as exc:
+            ap.error(str(exc))
+        # Keep the original aggregate values available for comparison only.
+        data=dict(payload[0])
+    elif args.private_dir:
         data=json.loads(json.dumps(extract(args.private_dir)))
         if args.write_reference:
             ref.write_text(json.dumps(data,ensure_ascii=False,indent=2,sort_keys=True)+'\n',encoding='utf-8')
@@ -136,12 +152,34 @@ def main():
     f=data.pop('recurring_keywords')
     e={(a,b):n for a,b,n in data.pop('recurring_pairs')}
     data['thresholds']=[network(f,e,t) for t in (2,3,4)]
-    assert [(r['terms'],r['connected'],r['edges'],r['communities']) for r in data['thresholds']]==[(29,26,56,4),(13,12,16,2),(6,6,6,2)]
+    if not csv_mode: assert [(r['terms'],r['connected'],r['edges'],r['communities']) for r in data['thresholds']]==[(29,26,56,4),(13,12,16,2),(6,6,6,2)]
     args.output.mkdir(parents=True,exist_ok=True)
     (args.output/'results.json').write_text(json.dumps(data,ensure_ascii=False,sort_keys=True,indent=2)+'\n',encoding='utf-8')
     with (args.output/'keyword_thresholds.csv').open('w',encoding='utf-8',newline='') as f:
         keys=['cutoff','terms','connected','isolates','edges','communities']
         w=csv.DictWriter(f,keys,extrasaction='ignore');w.writeheader();w.writerows(data['thresholds'])
-    print('Private rebuild verified' if args.private_dir else 'Public aggregate replay complete')
+    if csv_mode:
+        f,e=payload[2:4]
+        terms=sorted(f)
+        with (args.output/'co_word_matrix.csv').open('w',encoding='utf-8',newline='') as stream:
+            w=csv.writer(stream); w.writerow(['keyword', *terms])
+            for i in terms:
+                w.writerow([i, *(f[i] if i==j else e[tuple(sorted((i,j)))] for j in terms)])
+        if args.charts:
+            from csv_charts import build
+            build(args.output/'figures',payload,data)
+        recorded=json.loads(ref.read_text(encoding='utf-8'))
+        rebuilt=json.loads(json.dumps(payload[0]))
+        differences=sorted(k for k in rebuilt if rebuilt[k]!=recorded.get(k))
+        meta=dict(input_records=[rebuilt['retrieval'][k]['records'] for k in ('query_a','query_b')],
+                  matches_historical_count_metrics=not differences,
+                  fields_different_from_historical_reference=differences,
+                  note='Index keyword counts are computed from CSV metadata; legacy R parsing may differ.')
+        (args.output/'csv_comparison.json').write_text(json.dumps(meta,indent=2)+'\n',encoding='utf-8')
+        print('CSV rebuild complete')
+        if differences:
+            print('Different from original reference:', ', '.join(differences))
+    else:
+        print('Private rebuild verified' if args.private_dir else 'Public aggregate replay complete')
 if __name__=='__main__':
     main()
