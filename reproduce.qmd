@@ -2,9 +2,31 @@
 title: "Reproduce"
 ---
 
-## Rebuild from the two Scopus CSVs
+## Rebuild results and charts from Scopus CSVs
 
-The repository includes a CSV workflow for recalculating the statistics, keyword matrix, communities, and charts. It applies the archived screening decisions shipped with the code. See `docs/csv-reproduction.md` in the repository for the command and export fields. No intermediate R or VOSviewer files are required.
+The only external data inputs are **Query A (broad)** and **Query B (focused)** as CSV files. Follow the [Scopus queries and export protocol](methodology.qmd#complete-search-protocol). Export titles, authors, sources, publication years and types, citation counts, author and index keywords, and EID or a Scopus record link. Keep both CSVs outside Git.
+
+From the root of the [MRA repository](https://github.com/Dywane12/MRA), run these commands in PowerShell. Replace the two example paths with the actual locations of your CSV files. Skip the first command if you already have the virtual environment.
+
+```powershell
+py -3.12 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements-charts.txt
+.\.venv\Scripts\python.exe scripts\reproduce.py --query-a "C:\path\query_a.csv" --query-b "C:\path\query_b.csv" --charts --output build\csv-rebuild
+```
+
+On Linux or macOS, use `.venv/bin/python` in place of `.\.venv\Scripts\python.exe`. To regenerate only the data files, skip the package installation and omit `--charts`.
+
+| Output in `build/csv-rebuild/` | What it contains |
+|---|---|
+| `results.json` | Search and screening counts, bibliometric statistics, and keyword communities |
+| `keyword_thresholds.csv` | Network statistics at minimum frequencies of 2, 3, and 4 papers |
+| `co_word_matrix.csv` | Number of shared documents for each keyword pair |
+| `csv_comparison.json` | Fields that differ from the original report reference |
+| `figures/` | PDF charts and regenerated keyword networks when `--charts` is used |
+
+The script applies the archived screening decisions shipped with the repository. New records without a saved decision are marked unscreened. The generated keyword networks use their own layout, so they will look different from the original VOSviewer screenshots. No R export, saved matrix, or VOSviewer installation is needed.
+
+**Expected check:** The November snapshot yielded 435 broad records, 102 focused records, 43 direct candidates and 446 citations in the direct set. The keyword threshold table matched the report. The index-keyword inventory and rankings differ from the legacy R import.
 
 ## Public aggregate replay
 
@@ -24,4 +46,4 @@ Keep the original exports and the report's local analysis files outside the publ
 
 ## What was tested
 
-The core scripts were checked in an isolated Python 3.12.16 environment with both the public aggregate inputs and the original private snapshot. The two paths produced identical result JSON and keyword threshold CSV. The Quarto site renders from versioned content and images. No access to Scopus or VOSviewer is required to build the website.
+The core scripts were checked in an isolated Python 3.12.16 environment with both the public aggregate inputs and the original private snapshot. Those two paths produced identical result JSON and keyword threshold CSV. The CSV-based route was also tested on the historical records converted to CSV and regenerated 16 charts. The Quarto site renders from versioned content and images. No access to Scopus or VOSviewer is required to build the website.

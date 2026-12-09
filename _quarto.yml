@@ -14,7 +14,8 @@ website:
         text: Overview
       - methodology.qmd
       - findings.qmd
-      - reproduce.qmd
+      - href: reproduce.qmd
+        text: Reproduce
   page-footer: "Andrei Călin-Mihai · Research methodology · Scopus snapshot: November 2026"
 format:
   html:
